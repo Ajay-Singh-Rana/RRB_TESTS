@@ -1,0 +1,41 @@
+# Section B: Professional Knowledge (IT)
+E~In the CIA triad of information security, "C" stands for:~Control~Confidentiality~Compression~Cache~B~The triad is Confidentiality, Integrity and Availability.
+E~A malicious program that disguises itself as useful software is a:~Trojan horse~Compiler~Firewall~Router~A~Trojans trick users into installing them.
+E~Which tool is widely used for version control of source code?~Git~Excel~Notepad~Paint~A~Git tracks changes in files and supports collaboration.
+E~An HTTP status code 404 means:~Success~Page not found~Server error~Redirect~B~200 means OK, 404 means not found and 500 means internal server error.
+E~Which SQL clause is used to filter rows?~WHERE~GROUP~UNION~VIEW~A~WHERE restricts rows by a condition.
+E~CSS is used to:~Style the appearance of web pages~Store data~Encrypt data~Manage networks~A~Cascading Style Sheets define fonts, colours and layout.
+E~Which device connects multiple computers in a LAN and sends data to the intended computer?~Switch~Repeater~Antenna~Scanner~A~A switch forwards frames using MAC addresses.
+E~Which layer of the OSI model does HTTP work at?~Application~Transport~Network~Physical~A~HTTP, FTP and SMTP are application layer protocols.
+E~IoT stands for:~Internet of Things~Input of Tools~Internal Operating Tool~Integrated Output Terminal~A~IoT connects everyday devices to the internet.
+E~Which of these is a relational database?~MySQL~Photoshop~Chrome~VLC~A~MySQL, Oracle and PostgreSQL are relational databases.
+M~How many layers does the OSI model have?~4~5~7~9~C~The layers are Physical, Data Link, Network, Transport, Session, Presentation and Application.
+M~Which OSI layer deals with MAC addresses and frames?~Physical~Data Link~Network~Transport~B~The Data Link layer handles node-to-node delivery.
+M~NAT (Network Address Translation) is mainly used to:~Map private IP addresses to a public IP address~Encrypt emails~Block viruses~Store web pages~A~It lets many devices share one public IP address.
+M~The ping command uses which protocol?~ICMP~FTP~SMTP~HTTP~A~Ping uses ICMP echo request and reply messages.
+M~Which protocol is used to transfer files between computers?~FTP~SMTP~DNS~ARP~A~FTP uses ports 20 and 21.
+M~Which SQL join returns all rows from the left table and matching rows from the right table?~INNER JOIN~LEFT JOIN~RIGHT JOIN~CROSS JOIN~B~Unmatched rows from the right table show NULLs.
+M~Which constraint ensures that a column cannot have NULL values?~UNIQUE~NOT NULL~CHECK~DEFAULT~B~NOT NULL forces a value to be present.
+M~An index on a database column mainly helps to:~Speed up searching of records~Delete records~Encrypt data~Compress the table~A~Indexes work like the index of a book.
+M~In which phase of a computer's start-up do hardware checks happen before the OS loads?~POST~Shutdown~Defragmentation~Compilation~A~Power-On Self-Test checks the hardware.
+M~The core part of an operating system that manages memory, processes and devices is the:~Kernel~Shell~Compiler~Driver~A~The shell is the interface used to give commands to the kernel.
+M~Which file system is commonly used by Windows?~NTFS~ext4~APFS~XFS~A~ext4 is common in Linux and APFS in Apple systems.
+M~A queue in which the last position connects back to the first is a:~Circular queue~Deque~Priority queue~Stack~A~It makes better use of space in array implementations.
+M~Every correct recursive function must have a:~Base case~Global variable~Pointer~Loop~A~The base case stops the recursion.
+M~In OOP, a constructor is:~A method that runs when an object is created~A destroyed object~A type of loop~A database table~A~It initialises the object.
+M~An abstract class in Java:~Cannot be instantiated directly~Cannot have methods~Is always final~Has no subclasses~A~It is meant to be extended by subclasses.
+M~Exception handling in Java uses the keywords:~try and catch~if and else~for and while~switch and case~A~Code that may fail goes inside try and the error is handled in catch.
+M~Which data format is commonly used by REST APIs to exchange data?~JSON~EXE~MP3~BMP~A~JSON is a lightweight text format.
+M~CI/CD in software development refers to:~Continuous Integration and Continuous Delivery or Deployment~Computer Interface and Control Device~Code Inspection and Compression~Cloud Infrastructure and Compute Data~A~It automates building, testing and releasing software.
+M~A system that watches for suspicious activity in a network is an:~IDS~DBMS~CPU~ALU~A~An Intrusion Detection System raises alerts about attacks.
+M~Tricking a person into revealing confidential information is called:~Social engineering~Compression~Normalisation~Virtualisation~A~Phishing is a common form of it.
+H~Which data structure is used to check whether brackets in an expression are balanced?~Stack~Queue~Tree~Graph~A~Opening brackets are pushed and matched with closing ones when popped.
+H~What is the worst-case time complexity of quick sort?~O(n)~O(n log n)~O(n^2)~O(log n)~C~It happens when the pivot is always the smallest or largest element.
+H~The time complexity of heap sort is:~O(n)~O(n log n)~O(n^2)~O(log n)~B~Heap sort takes O(n log n) in all cases.
+H~With the FIFO page replacement algorithm, increasing the number of frames can sometimes increase page faults. This is called:~Belady's anomaly~Thrashing~Deadlock~Aging~A~It is a known anomaly of FIFO.
+H~Starvation of low-priority processes can be avoided by:~Aging~Spooling~Swapping~Paging~A~Aging gradually increases the priority of waiting processes.
+H~In public-key cryptography, a message meant for Ravi is encrypted with:~Ravi's public key~Ravi's private key~Sender's public key~A shared password~A~Only Ravi's private key can then decrypt it.
+H~How many usable host addresses does a /26 network have?~30~62~126~254~B~A /26 has 64 addresses and 2 are reserved.
+H~An attack that injects malicious scripts into web pages viewed by other users is:~XSS~DDoS~Sniffing~Ping flood~A~Cross-Site Scripting.
+H~An HTTP response code 301 indicates:~Permanent redirect~Not found~Forbidden~Created~A~The resource has moved permanently.
+H~A system built from many small independent services is described as:~Microservices architecture~Monolithic architecture~Mainframe~Batch system~A~Each service can be developed and deployed separately.

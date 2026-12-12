@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RRB Scale II Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>RRB Scale II IT Officer</strong><span id="timer" class="timer" hidden></span></div></header>
+<main class="wrap">
+
+  <section id="screen-start" class="card">
+    <h1>Take your test</h1>
+    <p class="muted">Enter the invite code you were given. Each code works for one attempt only, so the test cannot be retaken.</p>
+    <label>Invite code<input id="code" autocomplete="off" autocapitalize="characters" placeholder="e.g. K7M2QX9A"></label>
+    <label>Your name<input id="name" autocomplete="name" maxlength="60" placeholder="Your full name"></label>
+    <button id="btn-start" class="primary">Start test</button>
+    <p id="start-msg" class="msg" role="alert"></p>
+    <details class="rules"><summary>Rules</summary>
+      <ul>
+        <li>The timer starts when you press Start and keeps running if you close the page.</li>
+        <li>If you refresh, you can resume with the same code until time runs out.</li>
+        <li>Answers are saved on this device as you go, and the test is submitted automatically when time ends.</li>
+        <li>No negative marking. One mark for each correct answer.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="screen-quiz" class="card" hidden>
+    <div class="qhead"><span id="qtitle" class="muted"></span><span id="qprogress" class="muted"></span></div>
+    <h2 id="qtext"></h2>
+    <pre id="qcode" class="code" hidden></pre>
+    <div id="qopts" class="opts"></div>
+    <div class="nav">
+      <button id="btn-prev">Previous</button>
+      <button id="btn-clear" class="ghost">Clear answer</button>
+      <button id="btn-next">Next</button>
+    </div>
+    <div id="palette" class="palette" aria-label="Question navigator"></div>
+    <div class="submitrow">
+      <span id="answered" class="muted"></span>
+      <button id="btn-submit" class="primary">Submit test</button>
+    </div>
+  </section>
+
+  <section id="screen-result" class="card" hidden>
+    <h1>Result</h1>
+    <div id="scorebox" class="scorebox"></div>
+    <p id="result-note" class="muted"></p>
+    <h3>Review</h3>
+    <div id="review"></div>
+  </section>
+
+</main>
+<script src="config.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>

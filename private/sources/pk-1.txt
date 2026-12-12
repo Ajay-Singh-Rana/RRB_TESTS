@@ -1,0 +1,41 @@
+# Section B: Professional Knowledge (IT)
+E~Which data structure follows the Last In First Out (LIFO) principle?~Queue~Stack~Array~Graph~B~In a stack, the element pushed last is the first to be popped.
+E~What is the default port number of HTTP?~21~25~80~443~C~HTTP uses port 80. HTTPS uses 443, FTP uses 21 and SMTP uses 25.
+E~Which SQL command removes a table completely, including its structure?~DELETE~TRUNCATE~DROP~REMOVE~C~DROP deletes the table definition and its data. DELETE and TRUNCATE remove rows only.
+E~A foreign key in a table is used to:~Store passwords~Link the table to the primary key of another table~Speed up printing~Delete duplicate rows~B~A foreign key creates a relationship between two tables.
+E~Which of these is an open-source operating system?~Windows~Linux~macOS~DOS~B~Linux source code is freely available under the GNU GPL.
+E~A compiler:~Translates the whole program into machine code at once~Executes the program line by line~Stores data~Connects networks~A~An interpreter, by contrast, translates and runs one statement at a time.
+E~In the C language, the first element of an array has the index:~0~1~-1~Any number~A~Array indexing starts from 0.
+E~Which device protects a network by filtering traffic using rules?~Hub~Firewall~Switch~Repeater~B~A firewall allows or blocks packets based on security rules.
+E~Binary search can be applied only on a list that is:~Sorted~Unsorted~Linked~Empty~A~Binary search repeatedly halves a sorted list.
+E~HTML is mainly used to:~Store database records~Create the structure of web pages~Encrypt data~Compile programs~B~HTML (HyperText Markup Language) defines the structure of web content.
+M~The main purpose of normalisation in a database is to:~Increase redundancy~Reduce redundancy and improve consistency~Increase table size~Remove primary keys~B~Normalisation organises data into related tables to avoid duplication and update anomalies.
+M~Which SQL clause filters groups created by GROUP BY?~WHERE~HAVING~ORDER BY~LIMIT~B~WHERE filters rows before grouping. HAVING filters groups after aggregation.
+M~Which statement about TRUNCATE and DELETE is correct?~DELETE removes all rows faster than TRUNCATE~TRUNCATE removes all rows and cannot take a WHERE clause~DELETE cannot take a WHERE clause~They are identical~B~DELETE can remove selected rows using WHERE. TRUNCATE empties the whole table.
+M~What is the default port of DNS?~22~53~110~3389~B~DNS uses port 53. SSH uses 22, POP3 uses 110 and RDP uses 3389.
+M~Which protocol provides secure remote login to a server?~Telnet~SSH~FTP~HTTP~B~SSH encrypts the session. Telnet sends data in plain text.
+M~Which tree traversal of a binary search tree gives the values in sorted order?~Preorder~Inorder~Postorder~Level order~B~Inorder visits left subtree, root, then right subtree, giving ascending order in a BST.
+M~Insertion of a new node at the head of a singly linked list takes time:~O(1)~O(n)~O(log n)~O(n^2)~A~Only the head pointer needs to change, so the time is constant.
+M~In a hash table, when two keys map to the same index, it is called:~Overflow~Collision~Deadlock~Fragmentation~B~Collisions are handled by chaining or open addressing.
+M~Virtual memory allows a system to:~Run programs larger than the physical RAM~Increase CPU speed~Replace the hard disk~Remove the need for an OS~A~Part of the disk is used as an extension of RAM.
+M~A process that spends more time swapping pages than executing is said to be:~Starving~Thrashing~Blocked~Terminated~B~Thrashing happens when memory is badly overcommitted.
+M~Which of these is lighter and shares the memory of its parent process?~Process~Thread~Kernel~Daemon~B~Threads in the same process share the code, data and heap.
+M~Which SDLC model completes each phase before the next begins, with little room to go back?~Agile~Waterfall~Spiral~Prototype~B~The Waterfall model is sequential.
+M~Testing done after a change to confirm that existing features still work is called:~Regression testing~Smoke testing~Load testing~Alpha testing~A~Regression testing ensures new changes do not break old functionality.
+M~Hiding the internal details of a class and exposing only what is needed is:~Inheritance~Encapsulation~Polymorphism~Recursion~B~Encapsulation bundles data and methods and restricts direct access.
+M~The length of a MAC address is:~32 bits~48 bits~64 bits~128 bits~B~MAC addresses are 48 bits, written as six hexadecimal pairs.
+M~An IPv6 address is how many bits long?~32~64~128~256~C~IPv6 uses 128 bits. IPv4 uses 32 bits.
+M~A VPN is used to:~Create a secure encrypted tunnel over a public network~Increase screen resolution~Store backups~Compile code~A~VPNs protect data in transit between a user and a private network.
+M~A candidate key is:~Any column~A minimal set of attributes that can uniquely identify a row~A foreign key~A column with NULL values~B~One candidate key is chosen as the primary key.
+M~Which SQL object is a stored query that behaves like a virtual table?~Index~View~Trigger~Cursor~B~A view does not store data of its own. It shows data from underlying tables.
+M~Which service model gives users ready-to-use software over the internet, such as web email?~IaaS~PaaS~SaaS~DaaS~C~Software as a Service delivers applications through a browser.
+H~Which traversal technique uses a queue?~Depth First Search~Breadth First Search~Inorder~Postorder~B~BFS visits nodes level by level using a queue. DFS uses a stack or recursion.
+H~In a min-heap, the smallest element is at the:~Root~Last leaf~Middle~Right child of root~A~A min-heap keeps every parent less than or equal to its children.
+H~The time complexity of binary search on n sorted elements is:~O(n)~O(log n)~O(n log n)~O(1)~B~The search space halves in every step.
+H~Which ACID property means concurrent transactions do not interfere with each other?~Atomicity~Consistency~Isolation~Durability~C~Isolation makes concurrent transactions appear to run one after another.
+H~Which scheduling algorithm gives the minimum average waiting time when all burst times are known?~FCFS~Shortest Job First~Round Robin~Priority~B~SJF is provably optimal for average waiting time.
+H~Which attack places an attacker between two communicating parties so they can read or alter messages?~Man-in-the-middle attack~Brute force~Phishing~Ping of death~A~HTTPS and certificates help prevent it.
+H~Storing passwords as salted hashes is done to:~Make passwords reversible~Protect passwords even if the database leaks~Reduce database size~Speed up login~B~Salting makes identical passwords produce different hashes.
+H~An attack that floods a server with requests from many machines is called:~DDoS~SQL injection~Phishing~Spoofing~A~Distributed Denial of Service makes a service unavailable to genuine users.
+H~How many usable host addresses are in a /24 network?~254~255~256~512~A~A /24 has 256 addresses. Two are reserved for the network and broadcast addresses.
+H~Which statement about TCP and UDP is correct?~TCP is connectionless and UDP is connection-oriented~TCP is reliable and connection-oriented, and UDP is faster but unreliable~Both are unreliable~Both guarantee delivery~B~TCP uses acknowledgements and retransmission. UDP is used for streaming and DNS queries.

@@ -1,0 +1,367 @@
+{
+ "id": "pk-1",
+ "title": "Professional Knowledge (IT) - Test 1",
+ "minutes": 40,
+ "questions": [
+  {
+   "q": "Which device protects a network by filtering traffic using rules?",
+   "options": [
+    "Repeater",
+    "Switch",
+    "Firewall",
+    "Hub"
+   ]
+  },
+  {
+   "q": "Which service model gives users ready-to-use software over the internet, such as web email?",
+   "options": [
+    "PaaS",
+    "IaaS",
+    "SaaS",
+    "DaaS"
+   ]
+  },
+  {
+   "q": "A VPN is used to:",
+   "options": [
+    "Create a secure encrypted tunnel over a public network",
+    "Compile code",
+    "Store backups",
+    "Increase screen resolution"
+   ]
+  },
+  {
+   "q": "Testing done after a change to confirm that existing features still work is called:",
+   "options": [
+    "Alpha testing",
+    "Smoke testing",
+    "Load testing",
+    "Regression testing"
+   ]
+  },
+  {
+   "q": "Which ACID property means concurrent transactions do not interfere with each other?",
+   "options": [
+    "Durability",
+    "Isolation",
+    "Atomicity",
+    "Consistency"
+   ]
+  },
+  {
+   "q": "Virtual memory allows a system to:",
+   "options": [
+    "Increase CPU speed",
+    "Replace the hard disk",
+    "Run programs larger than the physical RAM",
+    "Remove the need for an OS"
+   ]
+  },
+  {
+   "q": "Which data structure follows the Last In First Out (LIFO) principle?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Graph",
+    "Array"
+   ]
+  },
+  {
+   "q": "Insertion of a new node at the head of a singly linked list takes time:",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n^2)",
+    "O(n)"
+   ]
+  },
+  {
+   "q": "How many usable host addresses are in a /24 network?",
+   "options": [
+    "255",
+    "254",
+    "256",
+    "512"
+   ]
+  },
+  {
+   "q": "Hiding the internal details of a class and exposing only what is needed is:",
+   "options": [
+    "Encapsulation",
+    "Recursion",
+    "Inheritance",
+    "Polymorphism"
+   ]
+  },
+  {
+   "q": "What is the default port number of HTTP?",
+   "options": [
+    "80",
+    "443",
+    "21",
+    "25"
+   ]
+  },
+  {
+   "q": "A foreign key in a table is used to:",
+   "options": [
+    "Speed up printing",
+    "Store passwords",
+    "Delete duplicate rows",
+    "Link the table to the primary key of another table"
+   ]
+  },
+  {
+   "q": "Which SQL clause filters groups created by GROUP BY?",
+   "options": [
+    "HAVING",
+    "LIMIT",
+    "ORDER BY",
+    "WHERE"
+   ]
+  },
+  {
+   "q": "Which SQL object is a stored query that behaves like a virtual table?",
+   "options": [
+    "View",
+    "Cursor",
+    "Index",
+    "Trigger"
+   ]
+  },
+  {
+   "q": "Which traversal technique uses a queue?",
+   "options": [
+    "Breadth First Search",
+    "Inorder",
+    "Postorder",
+    "Depth First Search"
+   ]
+  },
+  {
+   "q": "In a hash table, when two keys map to the same index, it is called:",
+   "options": [
+    "Deadlock",
+    "Overflow",
+    "Collision",
+    "Fragmentation"
+   ]
+  },
+  {
+   "q": "Which of these is lighter and shares the memory of its parent process?",
+   "options": [
+    "Daemon",
+    "Process",
+    "Kernel",
+    "Thread"
+   ]
+  },
+  {
+   "q": "Which SDLC model completes each phase before the next begins, with little room to go back?",
+   "options": [
+    "Agile",
+    "Waterfall",
+    "Spiral",
+    "Prototype"
+   ]
+  },
+  {
+   "q": "A process that spends more time swapping pages than executing is said to be:",
+   "options": [
+    "Thrashing",
+    "Starving",
+    "Terminated",
+    "Blocked"
+   ]
+  },
+  {
+   "q": "Which scheduling algorithm gives the minimum average waiting time when all burst times are known?",
+   "options": [
+    "Round Robin",
+    "Priority",
+    "Shortest Job First",
+    "FCFS"
+   ]
+  },
+  {
+   "q": "The length of a MAC address is:",
+   "options": [
+    "48 bits",
+    "128 bits",
+    "32 bits",
+    "64 bits"
+   ]
+  },
+  {
+   "q": "Which attack places an attacker between two communicating parties so they can read or alter messages?",
+   "options": [
+    "Ping of death",
+    "Phishing",
+    "Man-in-the-middle attack",
+    "Brute force"
+   ]
+  },
+  {
+   "q": "Which SQL command removes a table completely, including its structure?",
+   "options": [
+    "REMOVE",
+    "DROP",
+    "TRUNCATE",
+    "DELETE"
+   ]
+  },
+  {
+   "q": "An attack that floods a server with requests from many machines is called:",
+   "options": [
+    "DDoS",
+    "Spoofing",
+    "Phishing",
+    "SQL injection"
+   ]
+  },
+  {
+   "q": "In a min-heap, the smallest element is at the:",
+   "options": [
+    "Last leaf",
+    "Middle",
+    "Right child of root",
+    "Root"
+   ]
+  },
+  {
+   "q": "The time complexity of binary search on n sorted elements is:",
+   "options": [
+    "O(n log n)",
+    "O(n)",
+    "O(log n)",
+    "O(1)"
+   ]
+  },
+  {
+   "q": "Binary search can be applied only on a list that is:",
+   "options": [
+    "Unsorted",
+    "Sorted",
+    "Linked",
+    "Empty"
+   ]
+  },
+  {
+   "q": "An IPv6 address is how many bits long?",
+   "options": [
+    "64",
+    "256",
+    "32",
+    "128"
+   ]
+  },
+  {
+   "q": "The main purpose of normalisation in a database is to:",
+   "options": [
+    "Reduce redundancy and improve consistency",
+    "Increase table size",
+    "Increase redundancy",
+    "Remove primary keys"
+   ]
+  },
+  {
+   "q": "HTML is mainly used to:",
+   "options": [
+    "Compile programs",
+    "Encrypt data",
+    "Create the structure of web pages",
+    "Store database records"
+   ]
+  },
+  {
+   "q": "Which protocol provides secure remote login to a server?",
+   "options": [
+    "SSH",
+    "FTP",
+    "HTTP",
+    "Telnet"
+   ]
+  },
+  {
+   "q": "Which statement about TRUNCATE and DELETE is correct?",
+   "options": [
+    "DELETE cannot take a WHERE clause",
+    "DELETE removes all rows faster than TRUNCATE",
+    "TRUNCATE removes all rows and cannot take a WHERE clause",
+    "They are identical"
+   ]
+  },
+  {
+   "q": "A compiler:",
+   "options": [
+    "Translates the whole program into machine code at once",
+    "Stores data",
+    "Executes the program line by line",
+    "Connects networks"
+   ]
+  },
+  {
+   "q": "Which of these is an open-source operating system?",
+   "options": [
+    "Windows",
+    "DOS",
+    "Linux",
+    "macOS"
+   ]
+  },
+  {
+   "q": "A candidate key is:",
+   "options": [
+    "A minimal set of attributes that can uniquely identify a row",
+    "Any column",
+    "A foreign key",
+    "A column with NULL values"
+   ]
+  },
+  {
+   "q": "In the C language, the first element of an array has the index:",
+   "options": [
+    "0",
+    "1",
+    "-1",
+    "Any number"
+   ]
+  },
+  {
+   "q": "Which tree traversal of a binary search tree gives the values in sorted order?",
+   "options": [
+    "Postorder",
+    "Level order",
+    "Inorder",
+    "Preorder"
+   ]
+  },
+  {
+   "q": "Storing passwords as salted hashes is done to:",
+   "options": [
+    "Speed up login",
+    "Protect passwords even if the database leaks",
+    "Reduce database size",
+    "Make passwords reversible"
+   ]
+  },
+  {
+   "q": "What is the default port of DNS?",
+   "options": [
+    "53",
+    "3389",
+    "22",
+    "110"
+   ]
+  },
+  {
+   "q": "Which statement about TCP and UDP is correct?",
+   "options": [
+    "Both guarantee delivery",
+    "TCP is connectionless and UDP is connection-oriented",
+    "TCP is reliable and connection-oriented, and UDP is faster but unreliable",
+    "Both are unreliable"
+   ]
+  }
+ ]
+}

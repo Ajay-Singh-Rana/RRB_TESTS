@@ -1,0 +1,40 @@
+pk-3	1	0	BETWEEN 10 AND 20 includes both 10 and 20.
+pk-3	2	3	AVG calculates the mean of numeric values.
+pk-3	3	2	Chatbots use AI to understand and respond to users.
+pk-3	4	3	JavaScript runs in web browsers.
+pk-3	5	3	A ready process is in the queue waiting for CPU allocation.
+pk-3	6	2	They describe the size, speed and diversity of data.
+pk-3	7	2	SELECT DISTINCT returns only unique values.
+pk-3	8	0	The parent has not yet read its exit status.
+pk-3	9	0	Unit testing checks the smallest parts of code.
+pk-3	10	1	The four pillars are abstraction, encapsulation, inheritance and polymorphism.
+pk-3	11	1	In a ring topology each node connects to two neighbours.
+pk-3	12	2	They separate the user interface, business logic and database.
+pk-3	13	2	A primary key must be unique and not NULL.
+pk-3	14	1	Adaptive maintenance adjusts software to a new environment.
+pk-3	15	1	ls lists directory contents.
+pk-3	16	2	Independent modules with focused tasks are easier to maintain.
+pk-3	17	0	The last pushed element comes out first.
+pk-3	18	1	RAM is volatile.
+pk-3	19	3	Its time complexity is O(n^2).
+pk-3	20	2	C is a high-level language, though close to hardware.
+pk-3	21	3	DHCP gives devices an IP address, subnet mask and gateway.
+pk-3	22	3	HTTPS adds encryption and uses port 443.
+pk-3	23	2	GRANT and REVOKE are DCL commands.
+pk-3	24	3	WEP is outdated and easily broken.
+pk-3	25	2	SFTP encrypts both commands and data.
+pk-3	26	2	Each block stores the hash of the previous block.
+pk-3	27	1	Developers write code based on the design.
+pk-3	28	0	A gateway is the entry and exit point between networks.
+pk-3	29	3	With root at height 0, the maximum nodes are 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1.
+pk-3	30	3	The CA vouches that a public key belongs to a website or person.
+pk-3	31	1	PHP runs on the web server.
+pk-3	32	1	UNION ALL keeps duplicates.
+pk-3	33	1	chown changes the owner.
+pk-3	34	1	For example, name LIKE 'A%' finds names starting with A.
+pk-3	35	0	It is a decoy system.
+pk-3	36	2	A hash function converts data into a fixed-length digest.
+pk-3	37	3	A graph consists of vertices and edges.
+pk-3	38	2	A Data Flow Diagram models processes, data stores and data flows.
+pk-3	39	3	After n - 1 passes the list is sorted.
+pk-3	40	1	All nodes depend on the single shared cable.
