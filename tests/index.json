@@ -22,5 +22,23 @@
   "title": "Output Based Questions (C, C++, Java, Python)",
   "minutes": 50,
   "count": 50
+ },
+ {
+  "id": "pk-4",
+  "title": "Professional Knowledge (IT) - Test 4 (with output-based)",
+  "minutes": 45,
+  "count": 40
+ },
+ {
+  "id": "ca-1",
+  "title": "Computer Awareness - Test 1",
+  "minutes": 35,
+  "count": 40
+ },
+ {
+  "id": "fa-1",
+  "title": "Financial Awareness - Test 1",
+  "minutes": 35,
+  "count": 40
  }
 ]
