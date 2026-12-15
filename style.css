@@ -18,7 +18,7 @@ button.ghost{border-color:transparent;color:var(--muted)}
 button:disabled{opacity:.5;cursor:not-allowed}
 .msg{min-height:1.4em;color:var(--bad);margin:10px 0 0}
 .qhead{display:flex;justify-content:space-between}
-.code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:0 0 12px;white-space:pre}
+.code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:0 0 12px;white-space:pre-wrap}
 .opts{display:grid;gap:8px}
 .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .opt .k{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.85rem;font-weight:700}

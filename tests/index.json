@@ -40,5 +40,29 @@
   "title": "Financial Awareness - Test 1",
   "minutes": 35,
   "count": 40
+ },
+ {
+  "id": "pk-5",
+  "title": "Professional Knowledge: Programming Methodologies",
+  "minutes": 45,
+  "count": 40
+ },
+ {
+  "id": "pk-6",
+  "title": "Professional Knowledge: Mixed IT Topics",
+  "minutes": 40,
+  "count": 40
+ },
+ {
+  "id": "ca-2",
+  "title": "Computer Awareness: Rigorous",
+  "minutes": 35,
+  "count": 40
+ },
+ {
+  "id": "en-1",
+  "title": "English Language",
+  "minutes": 35,
+  "count": 40
  }
 ]

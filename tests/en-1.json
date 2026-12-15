@@ -1,0 +1,387 @@
+{
+ "id": "en-1",
+ "title": "English Language",
+ "minutes": 35,
+ "questions": [
+  {
+   "q": "Idioms: The meaning of the idiom \"to cut corners\" is:",
+   "options": [
+    "To turn at a road junction",
+    "To save time by running",
+    "To do something in the cheapest or easiest way, skipping proper steps",
+    "To make a table"
+   ]
+  },
+  {
+   "q": "Spotting Errors: Find the part of the sentence that has an error.",
+   "options": [
+    "A",
+    "D",
+    "B",
+    "C"
+   ],
+   "code": "(A) Neither the manager (B) nor his assistants (C) was present (D) at the meeting."
+  },
+  {
+   "q": "Match the column: Match the one-word substitutes in Column A with the phrases in Column B.",
+   "options": [
+    "1-Q, 2-R, 3-S, 4-P",
+    "1-R, 2-P, 3-Q, 4-S",
+    "1-S, 2-Q, 3-P, 4-R",
+    "1-R, 2-Q, 3-P, 4-S"
+   ],
+   "code": "A: 1. Orphan  2. Bibliophile  3. Atheist  4. Amateur\nB: P. One who does not believe in God  Q. A lover of books  R. A child who has lost parents  S. One who does something for pleasure, not as a profession"
+  },
+  {
+   "q": "Word usage: Choose the sentence in which the word is used correctly.",
+   "options": [
+    "The council will sensor the minister.",
+    "The council has the power to censure the minister.",
+    "The council will censure to the minister.",
+    "The council will censure the film before its release."
+   ]
+  },
+  {
+   "q": "Match the column: Match the words in Column A with their antonyms in Column B.",
+   "options": [
+    "1-S, 2-P, 3-R, 4-Q",
+    "1-S, 2-R, 3-P, 4-Q",
+    "1-R, 2-S, 3-Q, 4-P",
+    "1-P, 2-R, 3-S, 4-Q"
+   ],
+   "code": "A: 1. Expand  2. Ancient  3. Scarce  4. Victory\nB: P. Abundant  Q. Defeat  R. Modern  S. Contract"
+  },
+  {
+   "q": "Previous-year style: Choose the one word that can replace \"a person who can speak two languages\".",
+   "options": [
+    "Bilingual",
+    "Linguist",
+    "Polyglot",
+    "Orator"
+   ]
+  },
+  {
+   "q": "Match the column: Match the words in Column A with their meanings in Column B.",
+   "options": [
+    "1-R, 2-S, 3-Q, 4-P",
+    "1-R, 2-S, 3-P, 4-Q",
+    "1-P, 2-S, 3-R, 4-Q",
+    "1-S, 2-R, 3-P, 4-Q"
+   ],
+   "code": "A: 1. Candid  2. Frugal  3. Obsolete  4. Reluctant\nB: P. Out of date  Q. Unwilling  R. Honest and open  S. Careful with money"
+  },
+  {
+   "q": "Sentence Improvement: Choose the best replacement for the underlined part.",
+   "options": [
+    "are present",
+    "No improvement",
+    "have been present",
+    "was present"
+   ],
+   "code": "The CEO, along with his advisors, were present at the function."
+  },
+  {
+   "q": "Sentence Improvement: Choose the best replacement for the underlined part.",
+   "options": [
+    "from five years",
+    "for five years",
+    "during five years",
+    "No improvement"
+   ],
+   "code": "He has been working in this bank since five years."
+  },
+  {
+   "q": "Rearrangement: Arrange the parts P, Q, R, S to form a meaningful sentence.",
+   "options": [
+    "PQRS",
+    "QRPS",
+    "QPRS",
+    "QPSR"
+   ],
+   "code": "P: of the bank\nQ: the manager\nR: approved the loan\nS: after verifying the documents"
+  },
+  {
+   "q": "Rearrangement: Arrange the parts P, Q, R, S to form a meaningful sentence.",
+   "options": [
+    "RQPS",
+    "RPSQ",
+    "PRSQ",
+    "RPQS"
+   ],
+   "code": "P: has been rising\nQ: over the past decade\nR: the use of digital payments\nS: steadily"
+  },
+  {
+   "q": "Idioms: The meaning of the idiom \"a blessing in disguise\" is:",
+   "options": [
+    "Something that seems bad but turns out to be good",
+    "A hidden danger",
+    "A religious ceremony",
+    "A secret plan"
+   ]
+  },
+  {
+   "q": "Spotting Errors: Find the part of the sentence that has an error.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "code": "(A) He do not like (B) to travel (C) by air (D) during the monsoon."
+  },
+  {
+   "q": "Spotting Errors: Find the part of the sentence that has an error.",
+   "options": [
+    "D",
+    "B",
+    "C",
+    "A"
+   ],
+   "code": "(A) The news of his success (B) were welcomed (C) by all (D) his friends."
+  },
+  {
+   "q": "Sentence Correction: Choose the grammatically correct sentence.",
+   "options": [
+    "The number of applicants has increased this year.",
+    "A number of applicants has increased this year.",
+    "The number of applicants have increased this year.",
+    "The number of applicants are increasing this year."
+   ]
+  },
+  {
+   "q": "Fillers: Choose the word that best fills the blank. The auditor was asked to ______ the accounts before the annual meeting.",
+   "options": [
+    "scrutinise",
+    "dismiss",
+    "abandon",
+    "entertain"
+   ]
+  },
+  {
+   "q": "Sentence Correction: Choose the grammatically correct sentence.",
+   "options": [
+    "Each of the officers are submitting his report.",
+    "Each of the officers has submitted his report.",
+    "Each of the officers have submitted their report.",
+    "Each of the officer has submitted his report."
+   ]
+  },
+  {
+   "q": "Match the column: Match the idioms in Column A with their meanings in Column B.",
+   "options": [
+    "1-R, 2-S, 3-P, 4-Q",
+    "1-S, 2-Q, 3-R, 4-P",
+    "1-Q, 2-P, 3-S, 4-R",
+    "1-Q, 2-S, 3-P, 4-R"
+   ],
+   "code": "A: 1. Spill the beans  2. Break the ice  3. Hit the sack  4. Under the weather\nB: P. Go to bed  Q. Reveal a secret  R. Feel unwell  S. Start a conversation in an awkward situation"
+  },
+  {
+   "q": "Idioms: The meaning of the idiom \"to let the cat out of the bag\" is:",
+   "options": [
+    "To start an argument",
+    "To free a pet",
+    "To reveal a secret by mistake",
+    "To be lucky"
+   ]
+  },
+  {
+   "q": "Para Jumbles: Choose the correct order.",
+   "options": [
+    "QPRS",
+    "QRSP",
+    "RQPS",
+    "QRPS"
+   ],
+   "code": "P: Therefore, many companies are investing in cyber security.\nQ: Cyber attacks have increased sharply in recent years.\nR: These attacks can lead to financial loss and damage to reputation.\nS: Employees are also being trained to spot phishing emails."
+  },
+  {
+   "q": "Previous-year style: Choose the word that is closest in meaning to \"METICULOUS\".",
+   "options": [
+    "Careless",
+    "Very careful and precise",
+    "Hasty",
+    "Lazy"
+   ]
+  },
+  {
+   "q": "Rearrangement: Arrange the parts P, Q, R, S to form a meaningful sentence.",
+   "options": [
+    "QPRS",
+    "QPSR",
+    "QSPR",
+    "QRSP"
+   ],
+   "code": "P: for the exam\nQ: she prepared\nR: with great dedication\nS: all night"
+  },
+  {
+   "q": "Fillers: Choose the word that best fills the blank. Despite repeated warnings, he ______ to follow the safety rules.",
+   "options": [
+    "wished",
+    "agreed",
+    "refused",
+    "hoped"
+   ]
+  },
+  {
+   "q": "Sentence Improvement: Choose the best replacement for the underlined part.",
+   "options": [
+    "should attending",
+    "should attend",
+    "attended",
+    "to attend"
+   ],
+   "code": "Our teacher insisted that every student should to attend the seminar."
+  },
+  {
+   "q": "Para Jumbles: Choose the correct order.",
+   "options": [
+    "QSPR",
+    "QPRS",
+    "PQSR",
+    "QPSR"
+   ],
+   "code": "P: He saved a part of his salary every month.\nQ: Rohan started his first job at a small firm.\nR: After five years he bought a house.\nS: Over time his savings grew."
+  },
+  {
+   "q": "Previous-year style: Choose the word opposite in meaning to \"BENEVOLENT\".",
+   "options": [
+    "Kind",
+    "Charitable",
+    "Malevolent",
+    "Generous"
+   ]
+  },
+  {
+   "q": "Word usage: Choose the sentence in which the word is used correctly.",
+   "options": [
+    "The principle addressed the students in the assembly.",
+    "The principals of physics are difficult.",
+    "He took a stationery walk.",
+    "The principal addressed the students in the assembly."
+   ]
+  },
+  {
+   "q": "Word usage: Choose the sentence in which the word is used correctly.",
+   "options": [
+    "The two colours compliment each other well.",
+    "She was complemented for her excellent work.",
+    "She was complimented for her excellent work.",
+    "He gave a complementary speech."
+   ]
+  },
+  {
+   "q": "Fillers: Choose the pair of words that best fills the blanks. The new policy was ______ by the board, but the employees ______ it strongly.",
+   "options": [
+    "rejected, supported",
+    "ignored, welcomed",
+    "endorsed, opposed",
+    "criticised, praised"
+   ]
+  },
+  {
+   "q": "Spotting Errors: Find the part of the sentence that has an error.",
+   "options": [
+    "D",
+    "C",
+    "A",
+    "B"
+   ],
+   "code": "(A) The committee has submitted (B) its reports (C) to the Chairman (D) on last Friday."
+  },
+  {
+   "q": "Para Jumbles: Choose the correct order.",
+   "options": [
+    "QRPS",
+    "QRSP",
+    "QPRS",
+    "RQPS"
+   ],
+   "code": "P: As a result, many farmers started using drip irrigation.\nQ: Water scarcity became a serious problem in the region.\nR: The government offered subsidies on equipment.\nS: Crop yields improved significantly."
+  },
+  {
+   "q": "Idioms: The meaning of the idiom \"to burn the midnight oil\" is:",
+   "options": [
+    "To waste fuel",
+    "To sleep early",
+    "To work late into the night",
+    "To start a fire"
+   ]
+  },
+  {
+   "q": "Para Jumbles: Choose the correct order.",
+   "options": [
+    "1423",
+    "1234",
+    "1432",
+    "1243"
+   ],
+   "code": "1: The bank introduced a new mobile app.\n2: Customers can now open accounts without visiting a branch.\n3: This has reduced waiting time at branches.\n4: Simple video verification makes this possible."
+  },
+  {
+   "q": "Word usage: Choose the sentence in which the word is used correctly.",
+   "options": [
+    "The new policy will effects all employee from April.",
+    "The new policy will affects all employees from April.",
+    "The new policy will affect all employees from April.",
+    "The new policy will effect all employees from April."
+   ]
+  },
+  {
+   "q": "Sentence Correction: Choose the grammatically correct sentence.",
+   "options": [
+    "The manager along with his assistants have attended the meeting.",
+    "The manager along with his assistants were attending the meeting.",
+    "The manager along with his assistants is attending the meeting.",
+    "The manager along with his assistants are attending the meeting."
+   ]
+  },
+  {
+   "q": "Sentence Improvement: Choose the best replacement for the underlined part.",
+   "options": [
+    "No improvement",
+    "senior to me",
+    "more senior than I",
+    "seniors to me"
+   ],
+   "code": "She is senior than me by two years."
+  },
+  {
+   "q": "Previous-year style: Choose the correctly spelt word.",
+   "options": [
+    "Accomodasion",
+    "Accomodation",
+    "Accommodation",
+    "Acommodation"
+   ]
+  },
+  {
+   "q": "Rearrangement: Arrange the parts P, Q, R, S to form a meaningful sentence.",
+   "options": [
+    "SPRQ",
+    "SQRP",
+    "SRPQ",
+    "RPSQ"
+   ],
+   "code": "P: that she had been selected\nQ: was overjoyed\nR: on hearing\nS: the candidate"
+  },
+  {
+   "q": "Sentence Correction: Choose the grammatically correct sentence.",
+   "options": [
+    "Had I know about the delay, I will have informed you earlier.",
+    "Had I known about the delay, I would have informed you earlier.",
+    "Had I knew about the delay, I would have informed you earlier.",
+    "If I would have known about the delay, I would informed you earlier."
+   ]
+  },
+  {
+   "q": "Fillers: Choose the word that best fills the blank. He is not only intelligent ______ also hardworking.",
+   "options": [
+    "and",
+    "so",
+    "but",
+    "yet"
+   ]
+  }
+ ]
+}

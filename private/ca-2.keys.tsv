@@ -1,0 +1,40 @@
+ca-2	1	0	Open-source software also shares the source code.
+ca-2	2	0	Java virtual machines and some Python implementations use JIT compilation.
+ca-2	3	2	It works at the physical layer.
+ca-2	4	0	Message queues and application servers are examples.
+ca-2	5	2	It passes parameters to the server.
+ca-2	6	0	Ping sends ICMP echo requests.
+ca-2	7	1	Incognito does not save history or cookies after the session.
+ca-2	8	3	Used in industrial control and embedded devices.
+ca-2	9	2	An Uninterruptible Power Supply keeps systems running briefly.
+ca-2	10	1	Utility programs maintain and optimise the system.
+ca-2	11	1	A 60 Hz monitor redraws the image 60 times per second.
+ca-2	12	3	Port 20 was used for data in active mode.
+ca-2	13	0	The private range is 172.16.0.0 to 172.31.255.255.
+ca-2	14	1	802.11n is Wi-Fi 4 and 802.11ac is Wi-Fi 5.
+ca-2	15	2	It shows how many cycles per second the CPU performs.
+ca-2	16	0	Phishing sites can also use HTTPS.
+ca-2	17	2	A compiler translates high-level languages. An assembler is for assembly language.
+ca-2	18	2	DDR4 and DDR5 are common.
+ca-2	19	2	Ctrl+T opens a new tab and Ctrl+W closes the current tab.
+ca-2	20	0	It improves security and reduces broadcast traffic.
+ca-2	21	2	You do not declare the type of a variable in advance.
+ca-2	22	2	L1 is built into each core.
+ca-2	23	3	F5 reloads normally.
+ca-2	24	2	They use tags to describe the structure of data.
+ca-2	25	0	Multiprocessing uses more than one CPU.
+ca-2	26	2	A printer driver, for example, translates OS commands to printer commands.
+ca-2	27	2	Customer Relationship Management software, such as Salesforce.
+ca-2	28	1	SNMP manages network devices.
+ca-2	29	0	Pages may load more slowly the next time.
+ca-2	30	0	It forwards frames using MAC addresses.
+ca-2	31	2	The laser charges a drum, and toner sticks to it.
+ca-2	32	0	Cookies are sent with every request to the site.
+ca-2	33	1	The BIOS is an example.
+ca-2	34	2	4GLs are high-level, non-procedural languages such as SQL, where you state what you want and not how to get it.
+ca-2	35	3	The rules were followed but the algorithm is wrong.
+ca-2	36	2	The loader then places the executable in memory for running.
+ca-2	37	3	Syntax errors break the grammar rules of the language.
+ca-2	38	0	NVMe over PCIe is faster than SATA.
+ca-2	39	2	Firefox uses Gecko and Safari uses WebKit.
+ca-2	40	3	Memory slots and the chipset set the limit.
