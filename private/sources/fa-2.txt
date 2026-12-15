@@ -1,0 +1,41 @@
+# Financial Awareness
+M~After the MPC meeting of 4 December 2026, the repo rate stands at:~6.00%~5.75%~6.25%~5.50%~A~The MPC raised the repo rate to 6.00% on 4 Dec 2026 (after 5.50% in October).
+M~With the repo rate at 6.00%, the Standing Deposit Facility (SDF) rate is:~5.75%~6.00%~6.25%~5.50%~A~The corridor is 25 bps wide on each side of repo: SDF 5.75%, MSF and Bank Rate 6.25%.
+M~The MSF rate and Bank Rate after the December 2026 policy are:~6.25%~6.00%~5.75%~6.50%~A~MSF = Bank Rate = repo + 25 bps = 6.25%.
+H~The December 2026 rate hike was decided by what vote, with who dissenting?~5-1, Nagesh Kumar dissenting~6-0, unanimous~4-2, two external members dissenting~5-1, Governor dissenting~A~The vote was 5-1 with external member Nagesh Kumar dissenting.
+M~When is the next MPC meeting scheduled?~3-5 February 2027~8-10 February 2027~1-3 March 2027~5-7 April 2027~A~The February 2027 meeting is scheduled for 3-5 Feb.
+H~In its December 2026 policy, the RBI projected FY27 real GDP growth at:~7.5%~7.1%~6.8%~8.0%~A~GDP projection was raised from 7.1% to 7.5%; CPI projection for FY27 is 5.3%.
+M~The RBI's December 2026 projection for FY27 CPI inflation is:~5.3%~4.0%~6.1%~4.8%~A~FY27 CPI inflation was projected at 5.3%.
+M~The current CRR and SLR are respectively:~3% and 18%~4% and 18%~3% and 20%~4.5% and 21.5%~A~CRR is 3% of NDTL and SLR is 18%.
+H~The new CPI series released in 2026 uses which base year?~2024~2012~2022~2018~A~The revised CPI series has base 2024; October 2026 inflation printed 6.09% on it.
+H~The new GDP series introduced in 2026 uses which base year?~2022-23~2011-12~2020-21~2018-19~A~The base year was shifted from 2011-12 to 2022-23.
+M~Budget 2026-27 targets a fiscal deficit of:~4.3% of GDP~4.8% of GDP~5.1% of GDP~3.9% of GDP~A~The FY27 fiscal deficit target is 4.3% of GDP, with a debt-to-GDP anchor of 50±1% by 2030-31.
+M~Budget 2026-27 capital expenditure was set at:~₹12.2 lakh crore~₹11.1 lakh crore~₹10.2 lakh crore~₹14.0 lakh crore~A~Capex was set at ₹12.2 lakh crore.
+H~The debt anchor in the Budget 2026-27 fiscal roadmap is:~50% of GDP (±1%) by 2030-31~60% of GDP by 2028-29~40% of GDP by 2030-31~55% of GDP by 2026-27~A~Government debt is targeted at 50±1% of GDP by 2030-31.
+M~The Income Tax Act, 2025 came into effect from:~1 April 2026~1 April 2025~1 January 2026~1 April 2027~A~The new Act replaced the Income Tax Act, 1961 from 1 April 2026.
+M~Who chairs the 16th Finance Commission, covering 2026-31?~Arvind Panagariya~N.K. Singh~Y.V. Reddy~Raghuram Rajan~A~Dr Arvind Panagariya chairs the 16th Finance Commission.
+M~Who became MD and CEO of HDFC Bank on 27 October 2026?~Anup Bagchi~Sashidhar Jagdishan~Shyam Srinivasan~Amitabh Chaudhry~A~Anup Bagchi took over as MD and CEO on 27 Oct 2026.
+M~Who is the chairperson of the Financial Services Institutions Bureau (FSIB) as of late 2026?~S.C.L. Das~Bhanu Pratap Sharma~Rajiv Kumar~Tuhin Kanta Pandey~A~S.C.L. Das chairs the FSIB, which recommends heads of public sector banks.
+M~Who joined the RBI as Deputy Governor on 4 May 2026?~Rohit Jain~T. Rabi Sankar~Swaminathan J~M. Rajeshwar Rao~A~Rohit Jain became a Deputy Governor of the RBI on 4 May 2026.
+H~The Centre's stake sale in IDBI Bank to Fairfax-led group was for how much stake?~60.72%~51%~26%~74%~A~The deal covers 60.72% for ₹52,878 crore (CCEA approval 14 Oct 2026).
+H~Under the Banking Laws (Amendment) Act 2025, a bank account can have up to how many nominees?~Four~Two~Three~Six~A~The Act allows up to four nominees, and raised the "substantial interest" threshold to ₹2 crore.
+M~UPI "Tap & Pay" allows PIN-less payments using which technology?~NFC~QR code~Bluetooth~Infrared~A~Tap & Pay uses NFC, PIN-less up to ₹5,000.
+H~In October 2026, UPI recorded roughly how many transactions?~25.47 billion~12.0 billion~40.2 billion~8.5 billion~A~UPI processed about 25.47 bn transactions worth ₹31.53 lakh crore in October 2026.
+H~By when must UPI apps comply with the 30% market-share cap deadline?~31 December 2026~31 March 2026~30 June 2027~31 December 2025~A~The deadline for the 30% volume cap on a single TPAP was extended to 31 Dec 2026.
+H~Under the DMT Directions 2026 (Nov 2026), cash NEFT transfers at a branch are allowed up to:~₹50,000~₹25,000~₹1,00,000~₹10,000~A~Branch cash-based NEFT is capped at ₹50,000.
+H~Under the 2026 e-mandate framework, recurring payments up to what amount need no fresh authentication?~₹15,000~₹5,000~₹1,00,000~₹50,000~A~₹15,000 (₹1 lakh for insurance, mutual funds and card bills), with a 24-hour pre-debit notice.
+M~MuleHunter.AI, deployed by banks to detect mule accounts, was developed by:~RBI Innovation Hub~NPCI~SEBI~IBA~A~MuleHunter.AI is an AI tool from the RBI Innovation Hub.
+M~The Global Fintech Fest 2026 was held in:~Mumbai~Bengaluru~Gandhinagar~New Delhi~A~GFF 2026 took place on 8-11 Sep in Mumbai.
+H~India's trade deficit in October 2026 was about:~USD 39.9 billion~USD 20.1 billion~USD 12.4 billion~USD 55.0 billion~A~The merchandise trade deficit was USD 39.9 bn.
+M~NABARD was established in 1982 on the recommendation of:~Shivaraman Committee~Narasimham Committee~Rangarajan Committee~Nachiket Mor Committee~A~NABARD was set up in July 1982 on the Shivaraman Committee's recommendation.
+M~The share capital of a Regional Rural Bank is held in the ratio (Centre : State : Sponsor bank):~50 : 15 : 35~50 : 35 : 15~35 : 50 : 15~51 : 24 : 25~A~RRBs are owned 50% by the Centre, 15% by the State government and 35% by the sponsor bank.
+M~The Reserve Bank of India was established on:~1 April 1935~1 January 1949~15 August 1947~26 January 1950~A~The RBI began operations on 1 April 1935 under the RBI Act, 1934, and was nationalised on 1 January 1949.
+M~DICGC insures each depositor in a bank up to:~₹5 lakh~₹1 lakh~₹3 lakh~₹10 lakh~A~Deposit insurance cover is ₹5 lakh per depositor per bank.
+M~The maximum deposit a Payments Bank can hold per individual customer is:~₹2 lakh~₹1 lakh~₹5 lakh~₹10 lakh~A~The limit was raised from ₹1 lakh to ₹2 lakh per customer.
+M~The Pradhan Mantri Jan Dhan Yojana was launched in:~August 2014~January 2012~April 2016~October 2013~A~PMJDY was launched on 28 August 2014 for financial inclusion.
+M~The Atal Pension Yojana is open to subscribers in the age group of:~18 to 40 years~18 to 60 years~21 to 45 years~25 to 50 years~A~APY is open to Indian citizens aged 18-40 with a savings bank account.
+M~The overall priority sector lending target for domestic commercial banks is:~40% of ANBC~25% of ANBC~50% of ANBC~18% of ANBC~A~Domestic banks must lend 40% of Adjusted Net Bank Credit to priority sectors.
+M~NPCI was incorporated in:~2008~2002~2012~2016~A~NPCI was set up in 2008 as an umbrella organisation for retail payments.
+M~Under Basel III as applied by the RBI, the minimum total capital (CRAR) for banks, excluding buffers, is:~9%~8%~12%~10.5%~A~RBI requires 9% CRAR (Basel's global minimum is 8%), plus a 2.5% capital conservation buffer.
+M~The Lead Bank Scheme was introduced in:~1969~1991~1980~2005~A~The Lead Bank Scheme was introduced after the Gadgil Study Group's recommendation in 1969.
+M~Which institution is the apex body for agriculture and rural credit in India?~NABARD~SIDBI~NHB~EXIM Bank~A~NABARD is the apex development bank for agriculture and rural development; SIDBI serves MSMEs and NHB housing finance.
