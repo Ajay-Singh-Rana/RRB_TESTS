@@ -1,200 +1,80 @@
-pk-5	1	1	Subclasses depend on the internal details of the base class, so changing it can break them.
-pk-5	2	3	Strategy is a classic example of composition.
-pk-5	3	0	Mixins add behaviour through inheritance, so they are not the same as composition.
-pk-5	4	3	A subclass should be usable wherever its parent is expected without changing correctness.
-pk-5	5	3	Returning this (or self) allows the next call to be written on the result.
-pk-5	6	0	A failure in the middle is harder to locate.
-pk-5	7	2	The odd numbers 1, 3, 5 are squared to 1, 9, 25 and added to give 35.
-pk-5	8	0	strip removes outer spaces, lower converts to lowercase, and split(",") keeps the space before "exam".
-pk-5	9	2	A delegate can be swapped, whereas a superclass is fixed.
-pk-5	10	1	Players can exist without the team. Rooms of a house are normally shown as composition.
-pk-5	11	0	Each filter transforms data and passes it down the pipe.
-pk-5	12	1	Labeled adds a prefix and delegates the rest of the work to the wrapped Shape.
-pk-5	13	3	Composition is a strong ownership relationship.
-pk-5	14	0	__getattr__ is called for names the wrapper lacks, so sort() is forwarded to the wrapped list.
-pk-5	15	3	It means at least one object takes part in the relationship.
-pk-5	16	1	The receiver forwards the request to a delegate.
-pk-5	17	1	The relationship lasts only for the call.
-pk-5	18	0	append gives "abc" and reverse() gives "cba".
-pk-5	19	2	The behaviour object was replaced at run time, so move() uses NoFly.
-pk-5	20	1	Each object keeps the other alive.
-pk-5	21	1	Deleting the department does not delete the teacher it referred to.
-pk-5	22	3	For example, class Derived(b: Base) : Base by b.
-pk-5	23	2	Aggregation is a "has-a" relationship without ownership of the part's lifetime.
-pk-5	24	0	Office.p forwards the call to its Printer.
-pk-5	25	0	A filled diamond shows composition. A hollow triangle shows inheritance.
-pk-5	26	3	Service holds a Logger (composition) and passes the call on to it.
-pk-5	27	3	With true delegation, a call made on the delegate can refer back to the original object.
-pk-5	28	0	Dependency is a temporary "uses" relationship, such as a method parameter.
-pk-5	29	3	uniq compares each line only with the line before it.
-pk-5	30	0	"Is-a" and substitutability justify inheritance. Otherwise composition is safer.
-pk-5	31	1	A held object can be swapped, while the parent class of a class is fixed at compile time.
-pk-5	32	2	Composition builds behaviour by holding other objects (has-a) instead of extending a base class (is-a).
-pk-5	33	3	The Teacher object exists independently of Dept, which is the nature of aggregation.
-pk-5	34	0	A decorator holds the wrapped object and forwards calls, adding behaviour before or after.
-pk-5	35	2	The values 0, 2, 4, 6, 8 flow through the second generator, which keeps those divisible by 4: 0, 4, 8.
-pk-5	36	1	map converts the numbers to strings, and strings sort character by character, so '10' comes before '100' and '9' comes last.
-pk-5	37	2	Returning the stream allows the next << to be applied to it.
-pk-5	38	3	Each add returns self, so the calls chain on the same object.
-pk-5	39	3	Association is a general "uses-a" or "knows-a" relationship.
-pk-5	40	1	The standard output of ls becomes the standard input of wc.
-pk-6	1	0	None of the items is truthy, so any is False. all of an empty list is True.
-pk-6	2	0	EC2 gives virtual machines, which is infrastructure as a service.
-pk-6	3	2	403 means the server understood the request but refuses it.
-pk-6	4	0	A skewed tree behaves like a linked list.
-pk-6	5	2	A min-heap based priority queue picks the nearest unvisited vertex quickly.
-pk-6	6	2	COUNT(*) counts all rows.
-pk-6	7	2	Only model updates, not raw data, are sent to a central server.
-pk-6	8	2	Functions run on demand, and you do not manage servers.
-pk-6	9	1	Intel x86 processors are little-endian.
-pk-6	10	3	The server does not keep client session state between requests.
-pk-6	11	3	localStorage data stays in the browser and is not sent automatically.
-pk-6	12	2	Language models can produce plausible-sounding but false statements.
-pk-6	13	1	RISC emphasises load/store architecture.
-pk-6	14	2	The lambda squares each element.
-pk-6	15	3	Any Boolean function can be built using only NAND gates (or only NOR gates).
-pk-6	16	3	Structural hazards arise from hardware conflicts and control hazards from branches.
-pk-6	17	3	The provider secures the infrastructure, and the customer secures what they put on it.
-pk-6	18	3	The host part has 32 - 22 = 10 bits, so 2^10 = 1024 addresses.
-pk-6	19	0	A step of -1 reverses the tuple, and slicing a tuple gives a tuple.
-pk-6	20	0	The logical order is FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY.
-pk-6	21	3	Optimal replaces the page that will not be used for the longest time, which needs future knowledge.
-pk-6	22	3	The sum is A XOR B and the carry is A AND B.
-pk-6	23	0	A process rarely fills its last page completely, so part of that frame is wasted.
-pk-6	24	0	After the threshold, growth becomes linear (congestion avoidance).
-pk-6	25	3	Agile delivers in short iterations and welcomes change.
-pk-6	26	2	:03d pads the number with zeros to a width of 3, and x * 2 is 10.
-pk-6	27	2	mutex guards the buffer, empty counts free slots and full counts filled slots.
-pk-6	28	1	The Banker's algorithm grants a request only if the system stays in a safe state.
-pk-6	29	0	The line is determined by the block address modulo the number of lines.
-pk-6	30	2	BGP exchanges routing information between autonomous systems on the internet.
-pk-6	31	0	Comparing with NULL gives UNKNOWN, so NOT IN returns no rows.
-pk-6	32	0	Class D is reserved for multicast and Class E for experimental use.
-pk-6	33	1	Software bots perform repetitive, rule-based tasks.
-pk-6	34	0	It needs log2(8) = 3 select lines.
-pk-6	35	2	It lets you define subnets, routing and security rules.
-pk-6	36	1	A full binary tree has L - 1 internal nodes, so the total is 2L - 1.
-pk-6	37	1	UNION ALL keeps all rows, including duplicates.
-pk-6	38	3	Multiplication has higher precedence, so B * C becomes BC*, and then A is added: ABC*+.
-pk-6	39	2	It helps in IoT and real-time applications.
-pk-6	40	3	The first bit stays 1. Next bits are 1 XOR 0 = 1 and 0 XOR 1 = 1, giving 111.
-ca-2	1	0	Open-source software also shares the source code.
-ca-2	2	0	Java virtual machines and some Python implementations use JIT compilation.
-ca-2	3	2	It works at the physical layer.
-ca-2	4	0	Message queues and application servers are examples.
-ca-2	5	2	It passes parameters to the server.
-ca-2	6	0	Ping sends ICMP echo requests.
-ca-2	7	1	Incognito does not save history or cookies after the session.
-ca-2	8	3	Used in industrial control and embedded devices.
-ca-2	9	2	An Uninterruptible Power Supply keeps systems running briefly.
-ca-2	10	1	Utility programs maintain and optimise the system.
-ca-2	11	1	A 60 Hz monitor redraws the image 60 times per second.
-ca-2	12	3	Port 20 was used for data in active mode.
-ca-2	13	0	The private range is 172.16.0.0 to 172.31.255.255.
-ca-2	14	1	802.11n is Wi-Fi 4 and 802.11ac is Wi-Fi 5.
-ca-2	15	2	It shows how many cycles per second the CPU performs.
-ca-2	16	0	Phishing sites can also use HTTPS.
-ca-2	17	2	A compiler translates high-level languages. An assembler is for assembly language.
-ca-2	18	2	DDR4 and DDR5 are common.
-ca-2	19	2	Ctrl+T opens a new tab and Ctrl+W closes the current tab.
-ca-2	20	0	It improves security and reduces broadcast traffic.
-ca-2	21	2	You do not declare the type of a variable in advance.
-ca-2	22	2	L1 is built into each core.
-ca-2	23	3	F5 reloads normally.
-ca-2	24	2	They use tags to describe the structure of data.
-ca-2	25	0	Multiprocessing uses more than one CPU.
-ca-2	26	2	A printer driver, for example, translates OS commands to printer commands.
-ca-2	27	2	Customer Relationship Management software, such as Salesforce.
-ca-2	28	1	SNMP manages network devices.
-ca-2	29	0	Pages may load more slowly the next time.
-ca-2	30	0	It forwards frames using MAC addresses.
-ca-2	31	2	The laser charges a drum, and toner sticks to it.
-ca-2	32	0	Cookies are sent with every request to the site.
-ca-2	33	1	The BIOS is an example.
-ca-2	34	2	4GLs are high-level, non-procedural languages such as SQL, where you state what you want and not how to get it.
-ca-2	35	3	The rules were followed but the algorithm is wrong.
-ca-2	36	2	The loader then places the executable in memory for running.
-ca-2	37	3	Syntax errors break the grammar rules of the language.
-ca-2	38	0	NVMe over PCIe is faster than SATA.
-ca-2	39	2	Firefox uses Gecko and Safari uses WebKit.
-ca-2	40	3	Memory slots and the chipset set the limit.
-en-1	1	2	It often means sacrificing quality.
-en-1	2	3	With "neither ... nor", the verb agrees with the nearer subject, "assistants", so it should be "were present".
-en-1	3	3	An orphan is a child who has lost parents, a bibliophile loves books, an atheist does not believe in God and an amateur does something for pleasure.
-en-1	4	1	"Censure" means to criticise formally. "Censor" means to remove objectionable parts.
-en-1	5	1	Expand-contract (S), ancient-modern (R), scarce-abundant (P), victory-defeat (Q).
-en-1	6	0	A polyglot knows many languages.
-en-1	7	1	Candid = honest and open (R), frugal = careful with money (S), obsolete = out of date (P), reluctant = unwilling (Q).
-en-1	8	3	The subject is "CEO", which is singular, so "was present".
-en-1	9	1	"For" is used with a period of time, and "since" with a starting point.
-en-1	10	2	"The manager of the bank approved the loan after verifying the documents."
-en-1	11	1	"The use of digital payments has been rising steadily over the past decade."
-en-1	12	0	An apparent misfortune that has a good result.
-en-1	13	0	The auxiliary must agree with the subject: "He does not like".
-en-1	14	1	"News" is an uncountable singular noun, so the verb should be "was welcomed".
-en-1	15	0	"The number of" takes a singular verb. "A number of" takes a plural verb.
-en-1	16	0	"Scrutinise" means to examine carefully, which suits accounts and auditors.
-en-1	17	1	"Each" is singular, so it takes "has" and "his". The noun after "of the" must be plural: officers.
-en-1	18	3	Spill the beans = reveal a secret (Q), break the ice = start a conversation (S), hit the sack = go to bed (P), under the weather = feel unwell (R).
-en-1	19	2	It refers to disclosing information that was meant to be hidden.
-en-1	20	3	Problem (Q), effect (R), therefore response (P), further step (S).
-en-1	21	1	Meticulous means showing great attention to detail.
-en-1	22	1	"She prepared for the exam all night with great dedication" is the natural order: Q, P, S, R.
-en-1	23	2	"Despite" signals contrast, so refusing to follow the rules fits.
-en-1	24	1	After "should", the base form of the verb is used: "should attend".
-en-1	25	3	Job (Q), saving (P), savings grew (S), bought a house (R).
-en-1	26	2	Benevolent means well-meaning and kind. Malevolent means wishing harm.
-en-1	27	3	"Principal" means head of a school. "Principle" means a rule.
-en-1	28	2	"Compliment" means praise. "Complement" means something that completes.
-en-1	29	2	The board approved it (endorsed), but the employees were against it (opposed): a contrast.
-en-1	30	0	With a specific day name used with "last", the preposition "on" is not used: "last Friday".
-en-1	31	0	Problem (Q), government action (R), result (P), outcome (S).
-en-1	32	2	It means working or studying late at night.
-en-1	33	3	Introduction (1), what customers can do (2), "this" in 4 refers to it, then the result (3): 1-2-4-3.
-en-1	34	2	"Affect" is a verb meaning to influence. "Effect" is usually a noun (result).
-en-1	35	2	"Along with" does not make the subject plural. The subject is "manager", so the verb is singular: is.
-en-1	36	1	"Senior" takes "to", not "than".
-en-1	37	2	Accommodation has double c and double m.
-en-1	38	1	"The candidate was overjoyed on hearing that she had been selected" is S, Q, R, P.
-en-1	39	1	A third conditional uses "Had + past participle ... would have + past participle".
-en-1	40	2	"Not only ... but also" is the correlative pair.
-fa-2	1	0	The merchandise trade deficit was USD 39.9 bn.
-fa-2	2	3	RRBs are owned 50% by the Centre, 15% by the State government and 35% by the sponsor bank.
-fa-2	3	3	FY27 CPI inflation was projected at 5.3%.
-fa-2	4	3	The deadline for the 30% volume cap on a single TPAP was extended to 31 Dec 2026.
-fa-2	5	2	PMJDY was launched on 28 August 2014 for financial inclusion.
-fa-2	6	3	The FY27 fiscal deficit target is 4.3% of GDP, with a debt-to-GDP anchor of 50±1% by 2030-31.
-fa-2	7	0	The RBI began operations on 1 April 1935 under the RBI Act, 1934, and was nationalised on 1 January 1949.
-fa-2	8	2	Branch cash-based NEFT is capped at ₹50,000.
-fa-2	9	2	APY is open to Indian citizens aged 18-40 with a savings bank account.
-fa-2	10	2	Anup Bagchi took over as MD and CEO on 27 Oct 2026.
-fa-2	11	0	The limit was raised from ₹1 lakh to ₹2 lakh per customer.
-fa-2	12	1	Deposit insurance cover is ₹5 lakh per depositor per bank.
-fa-2	13	1	The revised CPI series has base 2024; October 2026 inflation printed 6.09% on it.
-fa-2	14	2	Domestic banks must lend 40% of Adjusted Net Bank Credit to priority sectors.
-fa-2	15	3	The February 2027 meeting is scheduled for 3-5 Feb.
-fa-2	16	2	The corridor is 25 bps wide on each side of repo: SDF 5.75%, MSF and Bank Rate 6.25%.
-fa-2	17	1	₹15,000 (₹1 lakh for insurance, mutual funds and card bills), with a 24-hour pre-debit notice.
-fa-2	18	0	UPI processed about 25.47 bn transactions worth ₹31.53 lakh crore in October 2026.
-fa-2	19	2	GFF 2026 took place on 8-11 Sep in Mumbai.
-fa-2	20	3	GDP projection was raised from 7.1% to 7.5%; CPI projection for FY27 is 5.3%.
-fa-2	21	1	S.C.L. Das chairs the FSIB, which recommends heads of public sector banks.
-fa-2	22	0	Tap & Pay uses NFC, PIN-less up to ₹5,000.
-fa-2	23	2	The MPC raised the repo rate to 6.00% on 4 Dec 2026 (after 5.50% in October).
-fa-2	24	2	RBI requires 9% CRAR (Basel's global minimum is 8%), plus a 2.5% capital conservation buffer.
-fa-2	25	1	MSF = Bank Rate = repo + 25 bps = 6.25%.
-fa-2	26	1	NPCI was set up in 2008 as an umbrella organisation for retail payments.
-fa-2	27	0	The base year was shifted from 2011-12 to 2022-23.
-fa-2	28	2	The Lead Bank Scheme was introduced after the Gadgil Study Group's recommendation in 1969.
-fa-2	29	1	Dr Arvind Panagariya chairs the 16th Finance Commission.
-fa-2	30	3	The vote was 5-1 with external member Nagesh Kumar dissenting.
-fa-2	31	3	Government debt is targeted at 50±1% of GDP by 2030-31.
-fa-2	32	2	Rohit Jain became a Deputy Governor of the RBI on 4 May 2026.
-fa-2	33	0	Capex was set at ₹12.2 lakh crore.
-fa-2	34	1	NABARD was set up in July 1982 on the Shivaraman Committee's recommendation.
-fa-2	35	3	The new Act replaced the Income Tax Act, 1961 from 1 April 2026.
-fa-2	36	2	MuleHunter.AI is an AI tool from the RBI Innovation Hub.
-fa-2	37	2	CRR is 3% of NDTL and SLR is 18%.
-fa-2	38	3	The deal covers 60.72% for ₹52,878 crore (CCEA approval 14 Oct 2026).
-fa-2	39	2	The Act allows up to four nominees, and raised the "substantial interest" threshold to ₹2 crore.
-fa-2	40	0	NABARD is the apex development bank for agriculture and rural development; SIDBI serves MSMEs and NHB housing finance.
+en-2	1	1	Wanted to make tea (R), boiled water (P), added leaves (Q), poured (S).
+en-2	2	0	Comparative: "taller than". Formal usage prefers "than I (am)".
+en-2	3	1	Rapid means fast.
+en-2	4	0	It describes something that happens very rarely.
+en-2	5	0	Double comparative. Use "smarter".
+en-2	6	0	A poet writes poems.
+en-2	7	3	Hot-cold, up-down, early-late, strong-weak.
+en-2	8	2	An auditor examines accounts, an architect designs buildings, a pilot flies aircraft, a cashier handles cash.
+en-2	9	1	"The clerk checked every document carefully": P, R, S, Q.
+en-2	10	1	"The customer opened an account in the bank after submitting the form."
+en-2	11	3	"My mother goes to the market every Sunday."
+en-2	12	0	It describes a task that is very easy.
+en-2	13	2	Third person singular: "She has completed".
+en-2	14	0	The next move is yours.
+en-2	15	0	"To be silent" is correct; "silent" is an adjective and needs "be".
+en-2	16	1	Q (walked home), S (long day), P (tired), R (so he slept early).
+en-2	17	3	Compound adjectives take the singular: "a ten-year-old son".
+en-2	18	2	"Buy" is the verb meaning to purchase.
+en-2	19	3	Ancient means very old; modern is the opposite.
+en-2	20	3	"Since" is used with a point in time, here "since morning".
+en-2	21	2	"Prefer ... to" is the correct structure.
+en-2	22	0	The usual collocation is "good at" a subject.
+en-2	23	1	The sentence is already correct.
+en-2	24	2	"Their" shows possession.
+en-2	25	2	"Accept" means to receive; "except" means excluding.
+en-2	26	3	"Children" is plural, so "are playing".
+en-2	27	1	Only the first is grammatical; "their" is accepted as a singular pronoun in modern usage.
+en-2	28	1	Opening (P), queue (Q), entry (R), later thinning (S).
+en-2	29	1	"Neither" takes a singular verb.
+en-2	30	3	First conditional: if + present simple, will + base verb.
+en-2	31	3	"He goes" is correct for the third person singular.
+en-2	32	0	"Whether" introduces alternatives; "weather" refers to climate conditions.
+en-2	33	0	Necessary: one c, two s.
+en-2	34	0	Break a leg = good luck, cost an arm and a leg = very expensive, hit the books = study hard, pull someone's leg = tease.
+en-2	35	1	With a third-person singular subject in the present tense, use "doesn't" with the base verb.
+en-2	36	2	"The school was closed because of heavy rain yesterday."
+en-2	37	0	"Each" is singular, so "has completed".
+en-2	38	2	Brave = courageous, honest = truthful, lazy = idle, rich = wealthy.
+en-2	39	0	Q introduces UPI, P describes it, S says who made it, R says current use.
+en-2	40	1	It means talking without getting to the main subject.
+fa-3	1	3	DICGC insures deposits up to ₹5 lakh.
+fa-3	2	0	India's financial year is April to March.
+fa-3	3	2	Anup Bagchi took over as MD and CEO of HDFC Bank.
+fa-3	4	1	SEBI regulates the stock market.
+fa-3	5	2	NEFT is an electronic fund transfer system run by the RBI and operates 24x7.
+fa-3	6	2	The RBI is India's central bank and is headquartered in Mumbai.
+fa-3	7	2	The Insurance Regulatory and Development Authority of India.
+fa-3	8	2	Bank Rate and MSF rate are 25 bps above the repo rate.
+fa-3	9	1	The e₹ is the digital form of the Indian rupee issued by the RBI.
+fa-3	10	3	It is a small savings scheme for the girl child.
+fa-3	11	3	PMJDY aims to bring everyone into the formal banking system.
+fa-3	12	2	The MPC raised it to 6.00% on 4 Dec 2026.
+fa-3	13	0	It replaced the Income Tax Act, 1961.
+fa-3	14	3	RTGS is meant for high-value transfers of ₹2 lakh and above.
+fa-3	15	1	GDP is the total value of goods and services produced within a country.
+fa-3	16	0	APY is open to those aged 18-40.
+fa-3	17	2	Each RRB is sponsored by a commercial bank, with ownership 50% Centre, 15% State and 35% sponsor bank.
+fa-3	18	2	Cheques are valid for three months from the date of issue.
+fa-3	19	0	GFF 2026 was held in Mumbai on 8-11 September.
+fa-3	20	0	GST was rolled out on 1 July 2017.
+fa-3	21	3	Near Field Communication allows payment by tapping the phone.
+fa-3	22	0	The RBI targets CPI inflation at 4% with a ±2% band.
+fa-3	23	3	KYC is the process banks use to verify customer identity.
+fa-3	24	0	It helps individuals save while earning interest.
+fa-3	25	1	Statutory Liquidity Ratio is held with the banks themselves in liquid assets.
+fa-3	26	0	The next meeting is on 3-5 February 2027.
+fa-3	27	3	Small Industries Development Bank of India.
+fa-3	28	3	NABARD stands for National Bank for Agriculture and Rural Development.
+fa-3	29	1	UPI supports QR-based payments.
+fa-3	30	3	The SLR stands at 18% of NDTL.
+fa-3	31	2	The Unique Identification Authority of India issues Aadhaar.
+fa-3	32	2	It has 11 characters: 4 letters, a zero, and 6 alphanumeric characters.
+fa-3	33	2	Repo is the rate at which the RBI lends to commercial banks against securities.
+fa-3	34	1	Budget 2026-27 targets a fiscal deficit of 4.3% of GDP.
+fa-3	35	1	The MPC has six members: three from the RBI and three external members.
+fa-3	36	1	Current and savings accounts can be withdrawn on demand.
+fa-3	37	2	NPCI operates UPI, RuPay, IMPS and other retail systems.
+fa-3	38	0	Cash Reserve Ratio is held with the RBI and earns no interest.
+fa-3	39	2	The National Payments Corporation of India developed UPI.
+fa-3	40	2	Dr Arvind Panagariya chairs the 16th Finance Commission.

@@ -7,6 +7,11 @@ tabs.Invites.rows.push(['ABC123', 'pk-1', 'new', '', '', 'x'], ['XYZ789', 'pk-1'
 const n = tabs.Keys.rows.filter(r => r[0] === 'pk-1').length;
 assert.strictEqual(n, 40);
 
+// info is read-only
+const inf = call({ action: 'info', code: 'abc123' });
+assert.ok(inf.ok && inf.status === 'new' && inf.testId === 'pk-1');
+assert.strictEqual(tabs.Invites.rows.find(x => x[0] === 'ABC123')[2], 'new');
+assert.strictEqual(call({ action: 'info', code: 'nope' }).ok, false);
 assert.strictEqual(call({ action: 'start', code: 'nope', name: 'A' }).ok, false);
 assert.strictEqual(call({ action: 'start', code: 'abc123', name: '' }).ok, false);   // name required
 let r = call({ action: 'start', code: ' abc123 ', name: 'Ravi' });                  // case/space insensitive
@@ -32,4 +37,5 @@ tabs.Invites.rows.find(x => x[0] === 'XYZ789')[4] = Date.now() - 60 * 60 * 1000;
 r = call({ action: 'submit', code: 'XYZ789', answers: keys.map(k => k[2]) });
 assert.ok(r.ok && r.late && r.score === 40);
 assert.strictEqual(tabs.Results.rows[2][8], 'LATE');
+assert.strictEqual(call({ action: 'info', code: 'ABC123' }).ok, false);              // used code rejected at info
 console.log('backend tests passed');

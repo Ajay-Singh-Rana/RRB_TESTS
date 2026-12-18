@@ -19,12 +19,32 @@
     <p id="start-msg" class="msg" role="alert"></p>
     <details class="rules"><summary>Rules</summary>
       <ul>
-        <li>The timer starts when you press Start and keeps running if you close the page.</li>
+        <li>If your code has revision notes, you read them first and the timer starts only when you press Start test after them.</li>
+        <li>Otherwise the timer starts when you press Start and keeps running if you close the page.</li>
         <li>If you refresh, you can resume with the same code until time runs out.</li>
         <li>Answers are saved on this device as you go, and the test is submitted automatically when time ends.</li>
         <li>No negative marking. One mark for each correct answer.</li>
       </ul>
     </details>
+  </section>
+
+  <section id="screen-notes" class="card" hidden>
+    <div class="qhead"><span id="ntitle" class="muted"></span><span id="ncount" class="muted"></span></div>
+    <div class="bar"><div id="nbar"></div></div>
+    <div id="ncard" class="fcard" tabindex="0" aria-live="polite"></div>
+    <div class="nav">
+      <button id="n-prev">&#8592; Back</button>
+      <button id="n-got" class="primary-soft">Got it</button>
+      <button id="n-next">Next &#8594;</button>
+    </div>
+    <div class="nav2">
+      <button id="n-all" class="ghost">Mark all as read</button>
+      <button id="n-reset" class="ghost">Start over</button>
+    </div>
+    <div id="npal" class="palette" aria-label="Cards"></div>
+    <p class="muted">The test timer has not started. Read at your own pace, then start the test once every card is marked as read.</p>
+    <button id="n-start" class="primary" disabled>Start test</button>
+    <p id="n-msg" class="msg" role="alert"></p>
   </section>
 
   <section id="screen-quiz" class="card" hidden>

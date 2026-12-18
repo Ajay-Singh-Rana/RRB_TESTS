@@ -60,6 +60,12 @@ function handle_(req) {
   if (!inv) return { ok: false, error: 'This invite code is not valid.' };
   var now = Date.now();
 
+  if (action === 'info') {
+    // Read-only: lets the page show revision notes before the timer starts. Changes nothing.
+    if (inv.status === 'done') return { ok: false, error: 'This invite code has already been used. The test can be taken only once.' };
+    return { ok: true, testId: inv.testId, status: inv.status };
+  }
+
   if (action === 'start') {
     if (inv.status === 'done') return { ok: false, error: 'This invite code has already been used. The test can be taken only once.' };
     var minutes = testMinutes_(inv.testId);

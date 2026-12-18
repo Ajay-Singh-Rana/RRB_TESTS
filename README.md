@@ -68,7 +68,7 @@ Open the `Results` tab in your Google Sheet. Each row has the name, test, score,
 ```
 node tools/dev_server.js
 ```
-Open http://localhost:8080 and use the code `TEST1CODE`. This uses an in-memory copy of the backend, so nothing is saved. `node tools/test_backend.js` runs the backend checks.
+Open http://localhost:8080 and use `TEST1CODE`, `TEST2CODE` and so on (one per test, printed when the server starts). This uses an in-memory copy of the backend, so nothing is saved. `node tools/test_backend.js` runs the backend checks.
 
 If you change `Code.gs`, redeploy it from Apps Script (**Deploy > Manage deployments > edit > New version**) so the same URL serves the new code.
 
@@ -76,3 +76,9 @@ If you change `Code.gs`, redeploy it from Apps Script (**Deploy > Manage deploym
 - It stops a code being used twice, including after a refresh or a different device. This is checked on the server.
 - It does not prove who is taking the test. The name is typed in, and anyone holding a code can use it. Send codes privately.
 - It cannot stop someone looking things up, or taking a screenshot of the questions. The questions are public files, but the answers are not.
+
+## Revision notes (flashcards before the test)
+If `notes/<testId>.json` exists, a person whose invite code points at that test first sees the notes as cards (Back / Got it / Next, swipe on mobile, "Mark all as read", "Start over"). The Start test button unlocks once every card is read, and the timer only starts then. Tests without a notes file go straight to the quiz.
+- Write notes as text (see `notes-src/fa-2.txt`) and run `python3 tools/make_notes.py notes-src/fa-2.txt fa-2` to produce `notes/fa-2.json`.
+- Notes are public files (anyone with the URL can read them). Answer keys stay private.
+- Backend change: `apps-script/Code.gs` has a new read-only `info` action. Paste the new Code.gs into Apps Script and redeploy (Deploy > Manage deployments > edit > New version).

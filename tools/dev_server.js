@@ -41,8 +41,9 @@ module.exports = { buildBackend };
 
 if (require.main === module) {
   const { tabs, ctx } = buildBackend();
-  ['pk-1', 'pk-2', 'pk-3', 'out-1'].forEach((t, i) => tabs.Invites.rows.push(['TEST' + (i + 1) + 'CODE', t, 'new', '', '', 'local']));
-  console.log('Local invite codes: TEST1CODE (pk-1), TEST2CODE (pk-2), TEST3CODE (pk-3), TEST4CODE (out-1)');
+  const ids = JSON.parse(fs.readFileSync(path.join(root, 'tests', 'index.json'), 'utf8')).map(t => t.id);
+  ids.forEach((t, i) => tabs.Invites.rows.push(['TEST' + (i + 1) + 'CODE', t, 'new', '', '', 'local']));
+  console.log('Local invite codes: ' + ids.map((t, i) => 'TEST' + (i + 1) + 'CODE (' + t + ')').join(', '));
   const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
   http.createServer((req, res) => {
     if (req.method === 'POST' && req.url === '/api') {

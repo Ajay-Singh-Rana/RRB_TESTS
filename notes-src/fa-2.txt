@@ -1,0 +1,84 @@
+# Financial Awareness: December 2026 revision
+## RBI policy rates after 4 Dec 2026 | Monetary policy
+- Repo rate: 6.00% (raised from 5.50%; earlier 5.25% held in Aug and raised to 5.50% on 7 Oct)
+- SDF (floor): 5.75%
+- MSF and Bank Rate: 6.25%
+- The corridor is repo ± 25 bps: SDF = repo - 0.25, MSF = Bank Rate = repo + 0.25
+> If repo changes, shift SDF and MSF by the same amount. That is a favourite one-step question.
+## MPC meeting details | Monetary policy
+- Six members: three from the RBI and three external
+- December 2026 decision: 5-1 vote, external member Nagesh Kumar dissented
+- Next meeting: 3-5 February 2027
+> Remember "5-1 and Nagesh Kumar" as one pair.
+## RBI projections (Dec 2026) | Economy
+- FY27 CPI inflation: 5.3%
+- FY27 real GDP growth: 7.5% (up from 7.1%)
+- Inflation target: 4% with a ±2% tolerance band (CPI based)
+## CRR and SLR | Banking basics
+- CRR 3% of NDTL, kept with the RBI in cash, earns no interest
+- SLR 18% of NDTL, kept by the bank itself in cash, gold and government securities
+- NDTL = Net Demand and Time Liabilities
+## New statistical series | Economy
+- New CPI series with base year 2024; October 2026 inflation: 6.09%
+- New GDP series with base year 2022-23 (earlier 2011-12)
+- Q1 FY27 growth 7.8% and Q2 FY27 7.9% on the new base
+> Base-year questions often ask the year, not the numbers.
+## Union Budget 2026-27 | Budget
+- Fiscal deficit target: 4.3% of GDP
+- Capital expenditure: ₹12.2 lakh crore
+- Gross borrowing: ₹17.2 lakh crore
+- Debt anchor: debt-to-GDP of 50% (±1%) by 2030-31
+## Tax and finance commission | Government
+- Income Tax Act, 2025 effective 1 April 2026 (replaces the 1961 Act)
+- 16th Finance Commission: chair Arvind Panagariya, covers 2026-31
+## UPI updates 2026 | Digital payments
+- Tap & Pay: NFC based, PIN-less up to ₹5,000
+- MyUPI built on NPCI's FiMI model, with a Safety Switch and Number Delink
+- October 2026: about 25.47 billion transactions worth ₹31.53 lakh crore
+- Deadline for the 30% market-share cap on a single UPI app: 31 December 2026
+- New P2M dispute rules apply from 23 December 2026
+- Proposed MDR (0.4% above ₹2,000, capped at ₹300) was deferred
+## DMT Directions 2026 | Payments
+- Issued 11 November 2026
+- Cash NEFT at a branch: up to ₹50,000
+- Cash pay-out: ₹10,000 per transaction and ₹25,000 per month
+- BC/ATM pay-in: ₹5,000 per transaction
+## E-mandates for recurring payments | Digital payments
+- Framework dated 21 April 2026
+- Up to ₹15,000: no fresh authentication
+- Up to ₹1 lakh for insurance, mutual funds and card bills
+- 24-hour pre-debit notice is mandatory
+## Fraud and security | Cyber safety
+- MuleHunter.AI: RBI Innovation Hub tool, used by 26 banks to detect mule accounts
+- IDPIC pilot with 8 banks
+- Q-SAFE committee on payment security
+- Proposed 1-hour cooling period for transfers above ₹10,000
+## Appointments | Current affairs
+- Anup Bagchi: MD and CEO of HDFC Bank from 27 October 2026
+- Rohit Jain: Deputy Governor of RBI from 4 May 2026
+- S.C.L. Das: chair of the Financial Services Institutions Bureau (FSIB)
+## Deals, laws and events | Current affairs
+- IDBI Bank: 60.72% stake sale to a Fairfax-led group for ₹52,878 crore (CCEA 14 Oct 2026)
+- Banking Laws (Amendment) Act 2025: up to 4 nominees; substantial interest raised to ₹2 crore
+- Global Fintech Fest 2026: Mumbai, 8-11 September
+## External sector | Economy
+- October 2026 trade deficit: about USD 39.9 billion
+- H1 net FDI: USD 9.5 billion (vs 8.1 billion a year earlier)
+- Forex import cover: about 10 months
+## Core institutions | Static
+- RBI: established 1 April 1935, nationalised 1 January 1949, HQ Mumbai
+- NABARD: set up 1982 on the Shivaraman Committee report; apex for agriculture and rural credit
+- SIDBI: MSMEs. NHB: housing finance
+- NPCI: incorporated 2008; runs UPI, RuPay, IMPS
+## Banking numbers to remember | Static
+- DICGC deposit insurance: ₹5 lakh per depositor per bank
+- Payments bank limit: ₹2 lakh per customer
+- RRB ownership: Centre 50%, State 15%, Sponsor bank 35%
+- Priority sector target: 40% of ANBC
+- Basel III minimum CRAR in India: 9%, plus a 2.5% capital conservation buffer
+- Lead Bank Scheme: 1969
+## Schemes | Static
+- PM Jan Dhan Yojana: launched August 2014, financial inclusion
+- Atal Pension Yojana: ages 18-40
+- Sukanya Samriddhi: girl child savings scheme
+> Schemes are usually asked as "who is eligible" or "which year", so learn those two things.

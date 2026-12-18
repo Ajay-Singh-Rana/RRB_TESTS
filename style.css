@@ -34,3 +34,16 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .rev{border-top:1px solid var(--line);padding:14px 0}
 .rev .tag{font-weight:700}.tag.ok{color:var(--ok)}.tag.bad{color:var(--bad)}.tag.skip{color:var(--warn)}
 .rules{margin-top:14px;color:var(--muted)}
+
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0 14px;overflow:hidden}
+.bar div{height:100%;width:0;background:var(--ok);transition:width .25s}
+.fcard{min-height:260px;border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;background:var(--bg);touch-action:pan-y;position:relative}
+.fcard h2{margin:2px 0 10px;font-size:1.2rem}
+.fcard ul{margin:0;padding-left:20px}.fcard li{margin:6px 0}
+.fcard .tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:10px;background:var(--sel);color:var(--brand);margin-bottom:6px}
+.fcard .tip{margin-top:12px;padding:8px 10px;border-left:3px solid var(--warn);background:var(--card);font-size:.92rem}
+.fcard .readmark{position:absolute;top:12px;right:14px;color:var(--ok);font-weight:700}
+.primary-soft{background:var(--sel);border-color:var(--brand);color:var(--brand);font-weight:600}
+.nav2{display:flex;justify-content:space-between;margin-top:6px}
+#npal button.read{background:var(--ok);color:#fff;border-color:var(--ok)}
+.code{white-space:pre-wrap}

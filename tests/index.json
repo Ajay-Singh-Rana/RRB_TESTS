@@ -70,5 +70,17 @@
   "title": "Financial Awareness: Dec 2026 Update",
   "minutes": 30,
   "count": 40
+ },
+ {
+  "id": "en-2",
+  "title": "English Language: Easy-Medium",
+  "minutes": 30,
+  "count": 40
+ },
+ {
+  "id": "fa-3",
+  "title": "Financial Awareness: Easy",
+  "minutes": 25,
+  "count": 40
  }
 ]
