@@ -1,80 +1,40 @@
-en-2	1	1	Wanted to make tea (R), boiled water (P), added leaves (Q), poured (S).
-en-2	2	0	Comparative: "taller than". Formal usage prefers "than I (am)".
-en-2	3	1	Rapid means fast.
-en-2	4	0	It describes something that happens very rarely.
-en-2	5	0	Double comparative. Use "smarter".
-en-2	6	0	A poet writes poems.
-en-2	7	3	Hot-cold, up-down, early-late, strong-weak.
-en-2	8	2	An auditor examines accounts, an architect designs buildings, a pilot flies aircraft, a cashier handles cash.
-en-2	9	1	"The clerk checked every document carefully": P, R, S, Q.
-en-2	10	1	"The customer opened an account in the bank after submitting the form."
-en-2	11	3	"My mother goes to the market every Sunday."
-en-2	12	0	It describes a task that is very easy.
-en-2	13	2	Third person singular: "She has completed".
-en-2	14	0	The next move is yours.
-en-2	15	0	"To be silent" is correct; "silent" is an adjective and needs "be".
-en-2	16	1	Q (walked home), S (long day), P (tired), R (so he slept early).
-en-2	17	3	Compound adjectives take the singular: "a ten-year-old son".
-en-2	18	2	"Buy" is the verb meaning to purchase.
-en-2	19	3	Ancient means very old; modern is the opposite.
-en-2	20	3	"Since" is used with a point in time, here "since morning".
-en-2	21	2	"Prefer ... to" is the correct structure.
-en-2	22	0	The usual collocation is "good at" a subject.
-en-2	23	1	The sentence is already correct.
-en-2	24	2	"Their" shows possession.
-en-2	25	2	"Accept" means to receive; "except" means excluding.
-en-2	26	3	"Children" is plural, so "are playing".
-en-2	27	1	Only the first is grammatical; "their" is accepted as a singular pronoun in modern usage.
-en-2	28	1	Opening (P), queue (Q), entry (R), later thinning (S).
-en-2	29	1	"Neither" takes a singular verb.
-en-2	30	3	First conditional: if + present simple, will + base verb.
-en-2	31	3	"He goes" is correct for the third person singular.
-en-2	32	0	"Whether" introduces alternatives; "weather" refers to climate conditions.
-en-2	33	0	Necessary: one c, two s.
-en-2	34	0	Break a leg = good luck, cost an arm and a leg = very expensive, hit the books = study hard, pull someone's leg = tease.
-en-2	35	1	With a third-person singular subject in the present tense, use "doesn't" with the base verb.
-en-2	36	2	"The school was closed because of heavy rain yesterday."
-en-2	37	0	"Each" is singular, so "has completed".
-en-2	38	2	Brave = courageous, honest = truthful, lazy = idle, rich = wealthy.
-en-2	39	0	Q introduces UPI, P describes it, S says who made it, R says current use.
-en-2	40	1	It means talking without getting to the main subject.
-fa-3	1	3	DICGC insures deposits up to ₹5 lakh.
-fa-3	2	0	India's financial year is April to March.
-fa-3	3	2	Anup Bagchi took over as MD and CEO of HDFC Bank.
-fa-3	4	1	SEBI regulates the stock market.
-fa-3	5	2	NEFT is an electronic fund transfer system run by the RBI and operates 24x7.
-fa-3	6	2	The RBI is India's central bank and is headquartered in Mumbai.
-fa-3	7	2	The Insurance Regulatory and Development Authority of India.
-fa-3	8	2	Bank Rate and MSF rate are 25 bps above the repo rate.
-fa-3	9	1	The e₹ is the digital form of the Indian rupee issued by the RBI.
-fa-3	10	3	It is a small savings scheme for the girl child.
-fa-3	11	3	PMJDY aims to bring everyone into the formal banking system.
-fa-3	12	2	The MPC raised it to 6.00% on 4 Dec 2026.
-fa-3	13	0	It replaced the Income Tax Act, 1961.
-fa-3	14	3	RTGS is meant for high-value transfers of ₹2 lakh and above.
-fa-3	15	1	GDP is the total value of goods and services produced within a country.
-fa-3	16	0	APY is open to those aged 18-40.
-fa-3	17	2	Each RRB is sponsored by a commercial bank, with ownership 50% Centre, 15% State and 35% sponsor bank.
-fa-3	18	2	Cheques are valid for three months from the date of issue.
-fa-3	19	0	GFF 2026 was held in Mumbai on 8-11 September.
-fa-3	20	0	GST was rolled out on 1 July 2017.
-fa-3	21	3	Near Field Communication allows payment by tapping the phone.
-fa-3	22	0	The RBI targets CPI inflation at 4% with a ±2% band.
-fa-3	23	3	KYC is the process banks use to verify customer identity.
-fa-3	24	0	It helps individuals save while earning interest.
-fa-3	25	1	Statutory Liquidity Ratio is held with the banks themselves in liquid assets.
-fa-3	26	0	The next meeting is on 3-5 February 2027.
-fa-3	27	3	Small Industries Development Bank of India.
-fa-3	28	3	NABARD stands for National Bank for Agriculture and Rural Development.
-fa-3	29	1	UPI supports QR-based payments.
-fa-3	30	3	The SLR stands at 18% of NDTL.
-fa-3	31	2	The Unique Identification Authority of India issues Aadhaar.
-fa-3	32	2	It has 11 characters: 4 letters, a zero, and 6 alphanumeric characters.
-fa-3	33	2	Repo is the rate at which the RBI lends to commercial banks against securities.
-fa-3	34	1	Budget 2026-27 targets a fiscal deficit of 4.3% of GDP.
-fa-3	35	1	The MPC has six members: three from the RBI and three external members.
-fa-3	36	1	Current and savings accounts can be withdrawn on demand.
-fa-3	37	2	NPCI operates UPI, RuPay, IMPS and other retail systems.
-fa-3	38	0	Cash Reserve Ratio is held with the RBI and earns no interest.
-fa-3	39	2	The National Payments Corporation of India developed UPI.
-fa-3	40	2	Dr Arvind Panagariya chairs the 16th Finance Commission.
+fa-4	1	1	PMFBY replaced earlier crop insurance schemes in 2016 with low farmer premium rates.
+fa-4	2	0	14 major private banks were nationalised in July 1969; 6 more in 1980.
+fa-4	3	1	IBC 2016: corporate cases are heard by the NCLT.
+fa-4	4	1	It lets feature phone users pay using IVR, missed call or sound-based methods.
+fa-4	5	1	RTGS is real-time gross settlement for high-value transfers.
+fa-4	6	0	RBI made NEFT 24x7 in December 2019.
+fa-4	7	3	SIDBI is headquartered in Lucknow; NABARD and EXIM Bank are in Mumbai.
+fa-4	8	2	Launched in 2016 for greenfield enterprises by SC/ST and women entrepreneurs.
+fa-4	9	2	NDB is headquartered in Shanghai; the AIIB is in Beijing.
+fa-4	10	0	It began as a pilot in 1992.
+fa-4	11	2	External Benchmark Lending Rate (EBLR) links loans to an external benchmark such as the repo rate.
+fa-4	12	0	PM-KISAN pays ₹2,000 every four months.
+fa-4	13	2	PMSBY gives ₹2 lakh for accidental death or full disability at ₹20 a year.
+fa-4	14	1	Centre 50%, State 15%, sponsor bank 35%.
+fa-4	15	0	Selling securities absorbs money from banks and reduces liquidity.
+fa-4	16	0	The AA framework enables consent-based data sharing among regulated entities.
+fa-4	17	1	The Narasimham Working Group (1975) led to the RRB Act, 1976.
+fa-4	18	1	RuPay is India's domestic card payment network.
+fa-4	19	3	Article 112 requires the annual financial statement; Article 280 is the Finance Commission; Article 360 is financial emergency.
+fa-4	20	1	KCC was launched in 1998 on the basis of a NABARD model scheme.
+fa-4	21	2	UPI was launched in April 2016, with BHIM following in December 2016.
+fa-4	22	1	PMJJBY gives ₹2 lakh cover for death from any cause, at ₹436 per year.
+fa-4	23	2	The RBI Act was amended in 2016 to set up the MPC and adopt flexible inflation targeting (4% with a ±2% band, CPI based).
+fa-4	24	1	Five RRBs were started on 2 October 1975, with the RRB Act following in 1976.
+fa-4	25	0	BBPS gives a single interoperable platform for bill payments.
+fa-4	26	2	The ₹1 note and all coins are issued by the Government; notes of ₹2 and above are issued by the RBI.
+fa-4	27	1	The wholesale pilot started in November 2022 and the retail pilot in December 2022.
+fa-4	28	1	The SBI Act of 1955 converted the Imperial Bank of India into SBI.
+fa-4	29	0	SARFAESI Act, 2002 permits secured creditors to take possession of collateral.
+fa-4	30	2	Sir Osborne Smith was the first Governor; C.D. Deshmukh was the first Indian Governor.
+fa-4	31	3	Overall PSL is 40%; agriculture 18%; micro enterprises 7.5%; weaker sections 12%.
+fa-4	32	3	Since April 2022 the SDF is the floor, repo is the middle (policy) rate and MSF is the ceiling.
+fa-4	33	3	MCLR replaced the Base Rate system in April 2016.
+fa-4	34	1	NABARD inspects RRBs and cooperative banks; the RBI regulates them.
+fa-4	35	3	Article 279A, inserted by the 101st Amendment, 2016.
+fa-4	36	2	AePS allows banking at micro-ATMs using the Aadhaar number and fingerprint.
+fa-4	37	2	The 90-day norm applies; later it is classified as sub-standard, doubtful or loss.
+fa-4	38	1	Under the Marginal Standing Facility, banks borrow overnight at a rate above repo.
+fa-4	39	2	Shishu up to ₹50,000, Kishor ₹50,001-5 lakh, Tarun ₹5-10 lakh.
+fa-4	40	1	Section 24 allows an SLR of up to 40%; the actual SLR is set by the RBI within that ceiling.

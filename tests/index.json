@@ -82,5 +82,11 @@
   "title": "Financial Awareness: Easy",
   "minutes": 25,
   "count": 40
+ },
+ {
+  "id": "fa-4",
+  "title": "Financial Awareness: RBI, Rural Credit and Schemes",
+  "minutes": 35,
+  "count": 40
  }
 ]

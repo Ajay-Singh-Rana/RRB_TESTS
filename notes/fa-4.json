@@ -1,0 +1,170 @@
+{
+ "title": "Financial Awareness: RBI, RRB, Rural Credit and Schemes",
+ "cards": [
+  {
+   "title": "RBI basics",
+   "tag": "RBI",
+   "points": [
+    "RBI established 1 April 1935 under the RBI Act, 1934; HQ Mumbai; nationalised 1 January 1949",
+    "First Governor: Sir Osborne Smith. First Indian Governor: C.D. Deshmukh",
+    "Issues all notes of ₹2 and above. The ₹1 note and all coins are issued by the Government of India (Ministry of Finance)",
+    "Acts as banker to the government and to banks, regulator of banks, manager of forex and issuer of currency"
+   ],
+   "tip": "RBI = notes (₹2+); Ministry of Finance = ₹1 note and coins."
+  },
+  {
+   "title": "Monetary policy framework",
+   "tag": "Monetary policy",
+   "points": [
+    "Flexible inflation targeting: CPI inflation 4% with a ±2% tolerance band",
+    "Statutory six-member MPC formed in 2016 (RBI Act amendment): three from RBI and three external",
+    "Policy repo rate is the main tool; decisions are by majority vote, and the Governor has the casting vote in a tie",
+    "Decisions are announced roughly every two months (six meetings a year)"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "LAF corridor",
+   "tag": "Monetary policy",
+   "points": [
+    "Repo rate: the rate at which the RBI lends short-term to banks (policy rate)",
+    "SDF (Standing Deposit Facility): the floor, since April 2022. Banks park surplus funds with the RBI without collateral",
+    "MSF: the ceiling. Banks borrow overnight above repo",
+    "Bank Rate: long-term lending rate and the penal reference rate; it is aligned with MSF",
+    "Now (Dec 2026): repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Liquidity tools",
+   "tag": "Monetary policy",
+   "points": [
+    "CRR: share of NDTL kept with the RBI in cash. Currently 3%, no interest paid",
+    "SLR: kept with the bank in liquid assets. Currently 18%. Maximum 40% under Section 24 of the Banking Regulation Act, 1949",
+    "OMO: RBI sells government securities to absorb liquidity, buys them to inject liquidity",
+    "Raising CRR or selling securities reduces liquidity (tight policy)"
+   ],
+   "tip": "Direction rule: sell, raise or hike means tighten. Buy, cut or lower means ease."
+  },
+  {
+   "title": "Lending rate benchmarks",
+   "tag": "Banking basics",
+   "points": [
+    "Base Rate system (2010) replaced by MCLR in April 2016",
+    "From 1 October 2019 floating-rate retail loans and MSME loans must use an external benchmark (EBLR), such as the repo rate",
+    "EBLR makes transmission of repo changes to borrowers faster"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Asset quality and recovery",
+   "tag": "Banking basics",
+   "points": [
+    "NPA: interest or principal overdue for more than 90 days",
+    "Categories: Sub-standard, Doubtful, Loss",
+    "SARFAESI Act, 2002: banks can take possession of collateral without court intervention",
+    "IBC, 2016: time-bound corporate insolvency resolution, handled by the NCLT",
+    "Basel III: minimum CRAR in India is 9% plus a 2.5% capital conservation buffer"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Nationalisation and structure",
+   "tag": "Banking basics",
+   "points": [
+    "14 banks nationalised in July 1969; 6 more in April 1980",
+    "SBI formed in 1955 from the Imperial Bank of India",
+    "Lead Bank Scheme: 1969. Narasimham Committee (1991) began financial sector reform",
+    "Small finance banks and payments banks began in 2015-16. A payments bank cannot lend"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Regional Rural Banks",
+   "tag": "RRB",
+   "points": [
+    "Recommended by the Narasimham Working Group (1975). First five RRBs set up on 2 October 1975; RRB Act 1976",
+    "Ownership: Centre 50%, State government 15%, Sponsor bank 35%",
+    "Aim: credit to small and marginal farmers, artisans and rural workers",
+    "Regulated by the RBI, supervised and inspected by NABARD",
+    "Over the years RRBs have been merged (amalgamated) to form larger state-level units"
+   ],
+   "tip": "50:15:35 and the year 1975 are the two most asked RRB facts."
+  },
+  {
+   "title": "NABARD and rural credit",
+   "tag": "Rural credit",
+   "points": [
+    "NABARD set up in July 1982 on the Shivaraman Committee recommendation; HQ Mumbai",
+    "Apex institution for agriculture and rural development, refinances RRBs, cooperatives and others",
+    "SHG-Bank Linkage Programme: started by NABARD in 1992",
+    "SIDBI (HQ Lucknow) is for MSMEs. NHB is for housing finance"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Kisan Credit Card and crop insurance",
+   "tag": "Rural credit",
+   "points": [
+    "KCC introduced 1998-99 for short-term crop loans and related needs, on a NABARD model scheme",
+    "PMFBY launched in 2016: crop insurance with low premium for farmers",
+    "Priority sector overall target 40% of ANBC; agriculture 18%, micro enterprises 7.5%, weaker sections 12%"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Income and credit schemes",
+   "tag": "Schemes",
+   "points": [
+    "PM-KISAN: ₹6,000 a year in three instalments of ₹2,000",
+    "MUDRA (2015): Shishu up to ₹50,000, Kishor ₹50,001 to ₹5 lakh, Tarun ₹5 lakh to ₹10 lakh",
+    "Stand-Up India (2016): ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Financial inclusion and insurance",
+   "tag": "Schemes",
+   "points": [
+    "PMJDY: launched August 2014, zero-balance accounts",
+    "PMJJBY: ₹2 lakh life cover, premium ₹436 a year",
+    "PMSBY: ₹2 lakh accidental death or disability cover, premium ₹20 a year",
+    "Atal Pension Yojana: ages 18-40; Sukanya Samriddhi: girl child",
+    "DICGC insures deposits up to ₹5 lakh per depositor per bank"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Payment systems",
+   "tag": "Digital payments",
+   "points": [
+    "NEFT: 24x7 since December 2019. RTGS: minimum ₹2 lakh, real time, 24x7",
+    "IMPS: launched 2010 by NPCI, instant and 24x7",
+    "UPI: launched April 2016 by NPCI; BHIM app December 2016",
+    "RuPay: NPCI's domestic card network. BBPS: unified bill payment system"
+   ],
+   "tip": "RTGS = large value (₹2 lakh+). NEFT = no minimum, batch or continuous settlement."
+  },
+  {
+   "title": "Inclusion technologies",
+   "tag": "Digital payments",
+   "points": [
+    "UPI 123PAY: UPI for feature phones (IVR, missed call, sound based)",
+    "AePS: Aadhaar number plus biometric to withdraw or transfer at micro-ATMs",
+    "Account Aggregator: RBI-regulated NBFC-AA shares financial data only with the user's consent",
+    "CBDC: wholesale pilot November 2022, retail (e₹-R) pilot December 2022"
+   ],
+   "tip": ""
+  },
+  {
+   "title": "Institutions and constitution",
+   "tag": "General GK",
+   "points": [
+    "SIDBI: Lucknow. NABARD, EXIM Bank, SBI: Mumbai",
+    "IMF and World Bank: Washington D.C. AIIB: Beijing. NDB (BRICS bank): Shanghai. BIS: Basel",
+    "Article 112: Budget. Article 280: Finance Commission. Article 279A: GST Council. Article 360: financial emergency"
+   ],
+   "tip": "Four articles, four topics: learn them as a set."
+  }
+ ]
+}
