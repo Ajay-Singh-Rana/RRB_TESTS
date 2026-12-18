@@ -1,0 +1,367 @@
+{
+ "id": "ca-2",
+ "title": "Computer Awareness: Rigorous",
+ "minutes": 35,
+ "questions": [
+  {
+   "q": "Software that is free to use but whose source code is not shared is:",
+   "options": [
+    "Freeware",
+    "Public-domain software",
+    "GPL software",
+    "Open-source software"
+   ]
+  },
+  {
+   "q": "A Just-In-Time (JIT) compiler:",
+   "options": [
+    "Compiles code to machine code at run time, just before it executes",
+    "Translates machine code to assembly",
+    "Removes all errors",
+    "Compiles only at installation"
+   ]
+  },
+  {
+   "q": "A network device that regenerates and amplifies signals to extend the distance is a:",
+   "options": [
+    "Gateway",
+    "Switch",
+    "Repeater",
+    "Router"
+   ]
+  },
+  {
+   "q": "Software that sits between the operating system and applications, helping them communicate over a network, is called:",
+   "options": [
+    "Middleware",
+    "Freeware",
+    "Malware",
+    "Shareware"
+   ]
+  },
+  {
+   "q": "In the URL https://www.example.com:443/page?id=5, \"?id=5\" is the:",
+   "options": [
+    "Protocol",
+    "Domain",
+    "Query string",
+    "Path"
+   ]
+  },
+  {
+   "q": "The command that tests whether another host on the network is reachable is:",
+   "options": [
+    "ping",
+    "tracert",
+    "format",
+    "copy"
+   ]
+  },
+  {
+   "q": "In Chrome, which shortcut opens an incognito window?",
+   "options": [
+    "Alt+N",
+    "Ctrl+Shift+N",
+    "Ctrl+N",
+    "Ctrl+Shift+T"
+   ]
+  },
+  {
+   "q": "An operating system that must respond to events within a guaranteed time is a:",
+   "options": [
+    "Batch operating system",
+    "Network operating system",
+    "Time-sharing operating system",
+    "Real-time operating system"
+   ]
+  },
+  {
+   "q": "A UPS in an office is used to:",
+   "options": [
+    "Increase internet speed",
+    "Cool the CPU",
+    "Provide backup power during a power failure",
+    "Store backups"
+   ]
+  },
+  {
+   "q": "A disk defragmenter is an example of:",
+   "options": [
+    "Middleware",
+    "Utility software",
+    "Application software",
+    "Firmware"
+   ]
+  },
+  {
+   "q": "The refresh rate of a monitor is measured in:",
+   "options": [
+    "Watts",
+    "Hertz",
+    "Bytes",
+    "Pixels"
+   ]
+  },
+  {
+   "q": "FTP uses which port for control connections?",
+   "options": [
+    "23",
+    "25",
+    "22",
+    "21"
+   ]
+  },
+  {
+   "q": "Which of the following is a private IPv4 address?",
+   "options": [
+    "172.20.1.5",
+    "172.32.1.5",
+    "192.169.1.1",
+    "11.1.1.1"
+   ]
+  },
+  {
+   "q": "Which Wi-Fi standard is also known as Wi-Fi 6?",
+   "options": [
+    "802.11g",
+    "802.11ax",
+    "802.11n",
+    "802.11b"
+   ]
+  },
+  {
+   "q": "Clock speed of a processor is measured in:",
+   "options": [
+    "Decibels",
+    "Gigabytes",
+    "Gigahertz",
+    "Megapixels"
+   ]
+  },
+  {
+   "q": "The padlock icon beside a URL means that:",
+   "options": [
+    "The connection to the site is encrypted, but it does not guarantee the site is trustworthy",
+    "The site is free of malware",
+    "Downloads are always safe",
+    "The site is government-approved"
+   ]
+  },
+  {
+   "q": "An assembler converts:",
+   "options": [
+    "Machine code into a high-level language",
+    "High-level code into assembly line by line",
+    "Assembly language into machine code",
+    "Source code into a web page"
+   ]
+  },
+  {
+   "q": "Which memory type is used as main memory in modern desktops?",
+   "options": [
+    "Optical disc",
+    "Flash ROM",
+    "DDR SDRAM",
+    "Magnetic tape"
+   ]
+  },
+  {
+   "q": "In most browsers, which key combination reopens the last closed tab?",
+   "options": [
+    "Ctrl+T",
+    "Ctrl+N",
+    "Ctrl+Shift+T",
+    "Ctrl+W"
+   ]
+  },
+  {
+   "q": "A VLAN is used to:",
+   "options": [
+    "Divide a physical network into separate logical networks",
+    "Increase RAM",
+    "Print on a network",
+    "Compress data"
+   ]
+  },
+  {
+   "q": "Python is described as a dynamically typed language because:",
+   "options": [
+    "It has no variables",
+    "It must be compiled to machine code",
+    "Variable types are determined at run time",
+    "It uses only numbers"
+   ]
+  },
+  {
+   "q": "Which cache level is the smallest and fastest?",
+   "options": [
+    "L2",
+    "L3",
+    "L1",
+    "RAM"
+   ]
+  },
+  {
+   "q": "Ctrl+F5 in a browser:",
+   "options": [
+    "Prints the page",
+    "Opens a new window",
+    "Closes the tab",
+    "Reloads the page ignoring the cached copy"
+   ]
+  },
+  {
+   "q": "HTML and XML are examples of:",
+   "options": [
+    "Assembly languages",
+    "Machine languages",
+    "Markup languages",
+    "Query languages"
+   ]
+  },
+  {
+   "q": "Running two or more programs at the same time on one CPU by switching rapidly between them is:",
+   "options": [
+    "Multitasking",
+    "Spooling",
+    "Multiprocessing",
+    "Multithreading only"
+   ]
+  },
+  {
+   "q": "Device drivers are:",
+   "options": [
+    "Games",
+    "Spreadsheets",
+    "System software that lets the OS communicate with hardware",
+    "Web browsers"
+   ]
+  },
+  {
+   "q": "Which of these systems is used to manage a company's customer relationships and sales data?",
+   "options": [
+    "DNS",
+    "GUI",
+    "CRM",
+    "BIOS"
+   ]
+  },
+  {
+   "q": "Which protocol uses port 161?",
+   "options": [
+    "DNS",
+    "SNMP",
+    "HTTP",
+    "SMTP"
+   ]
+  },
+  {
+   "q": "Clearing the browser cache will:",
+   "options": [
+    "Remove stored copies of web pages, images and scripts",
+    "Disconnect from the internet",
+    "Delete all bookmarks",
+    "Uninstall the browser"
+   ]
+  },
+  {
+   "q": "A switch operates at which layer of the OSI model (a basic switch)?",
+   "options": [
+    "Data Link layer",
+    "Application layer",
+    "Network layer",
+    "Physical layer"
+   ]
+  },
+  {
+   "q": "A laser printer forms an image using:",
+   "options": [
+    "Heat on paper only",
+    "Ribbon",
+    "Toner and a drum",
+    "Liquid ink only"
+   ]
+  },
+  {
+   "q": "Which browser feature stores up to about 5 MB per site and is not sent to the server automatically?",
+   "options": [
+    "localStorage",
+    "DNS cache",
+    "Cookies",
+    "Session ID"
+   ]
+  },
+  {
+   "q": "Firmware is:",
+   "options": [
+    "A type of virus",
+    "Permanent software stored in a hardware device, such as in ROM or flash memory",
+    "Software that needs a browser",
+    "An application for office use"
+   ]
+  },
+  {
+   "q": "Which of these is a fourth-generation language (4GL)?",
+   "options": [
+    "Assembly language",
+    "Machine language",
+    "SQL",
+    "Binary code"
+   ]
+  },
+  {
+   "q": "A program compiles and runs without any error message but prints a wrong answer. This is a:",
+   "options": [
+    "Syntax error",
+    "Hardware error",
+    "Linker error",
+    "Logical error"
+   ]
+  },
+  {
+   "q": "Which program combines object files and libraries to create an executable file?",
+   "options": [
+    "Loader",
+    "Debugger",
+    "Linker",
+    "Interpreter"
+   ]
+  },
+  {
+   "q": "A syntax error in a program is detected:",
+   "options": [
+    "By the monitor",
+    "Only after the program finishes",
+    "By the printer",
+    "By the compiler or interpreter before or during execution"
+   ]
+  },
+  {
+   "q": "NVMe SSDs connect to the computer through:",
+   "options": [
+    "PCIe",
+    "PS/2",
+    "VGA",
+    "Serial port"
+   ]
+  },
+  {
+   "q": "Which browser engine is used by Google Chrome?",
+   "options": [
+    "Trident",
+    "Gecko",
+    "Blink",
+    "WebKit only"
+   ]
+  },
+  {
+   "q": "Which of these determines the maximum amount of RAM a motherboard can support?",
+   "options": [
+    "Monitor size",
+    "Mouse",
+    "Keyboard type",
+    "Chipset and slots"
+   ]
+  }
+ ]
+}

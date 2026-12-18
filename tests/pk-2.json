@@ -1,0 +1,367 @@
+{
+ "id": "pk-2",
+ "title": "Professional Knowledge (IT) - Test 2",
+ "minutes": 40,
+ "questions": [
+  {
+   "q": "Starvation of low-priority processes can be avoided by:",
+   "options": [
+    "Swapping",
+    "Spooling",
+    "Paging",
+    "Aging"
+   ]
+  },
+  {
+   "q": "CI/CD in software development refers to:",
+   "options": [
+    "Cloud Infrastructure and Compute Data",
+    "Code Inspection and Compression",
+    "Computer Interface and Control Device",
+    "Continuous Integration and Continuous Delivery or Deployment"
+   ]
+  },
+  {
+   "q": "An index on a database column mainly helps to:",
+   "options": [
+    "Delete records",
+    "Speed up searching of records",
+    "Encrypt data",
+    "Compress the table"
+   ]
+  },
+  {
+   "q": "Which OSI layer deals with MAC addresses and frames?",
+   "options": [
+    "Transport",
+    "Physical",
+    "Network",
+    "Data Link"
+   ]
+  },
+  {
+   "q": "IoT stands for:",
+   "options": [
+    "Integrated Output Terminal",
+    "Internal Operating Tool",
+    "Internet of Things",
+    "Input of Tools"
+   ]
+  },
+  {
+   "q": "In OOP, a constructor is:",
+   "options": [
+    "A database table",
+    "A destroyed object",
+    "A method that runs when an object is created",
+    "A type of loop"
+   ]
+  },
+  {
+   "q": "Exception handling in Java uses the keywords:",
+   "options": [
+    "for and while",
+    "try and catch",
+    "if and else",
+    "switch and case"
+   ]
+  },
+  {
+   "q": "The ping command uses which protocol?",
+   "options": [
+    "HTTP",
+    "ICMP",
+    "FTP",
+    "SMTP"
+   ]
+  },
+  {
+   "q": "The time complexity of heap sort is:",
+   "options": [
+    "O(n)",
+    "O(log n)",
+    "O(n log n)",
+    "O(n^2)"
+   ]
+  },
+  {
+   "q": "Which SQL clause is used to filter rows?",
+   "options": [
+    "UNION",
+    "GROUP",
+    "WHERE",
+    "VIEW"
+   ]
+  },
+  {
+   "q": "The core part of an operating system that manages memory, processes and devices is the:",
+   "options": [
+    "Driver",
+    "Compiler",
+    "Kernel",
+    "Shell"
+   ]
+  },
+  {
+   "q": "Tricking a person into revealing confidential information is called:",
+   "options": [
+    "Social engineering",
+    "Normalisation",
+    "Virtualisation",
+    "Compression"
+   ]
+  },
+  {
+   "q": "A system built from many small independent services is described as:",
+   "options": [
+    "Monolithic architecture",
+    "Batch system",
+    "Mainframe",
+    "Microservices architecture"
+   ]
+  },
+  {
+   "q": "CSS is used to:",
+   "options": [
+    "Store data",
+    "Manage networks",
+    "Encrypt data",
+    "Style the appearance of web pages"
+   ]
+  },
+  {
+   "q": "Which layer of the OSI model does HTTP work at?",
+   "options": [
+    "Transport",
+    "Network",
+    "Application",
+    "Physical"
+   ]
+  },
+  {
+   "q": "Which of these is a relational database?",
+   "options": [
+    "Chrome",
+    "MySQL",
+    "VLC",
+    "Photoshop"
+   ]
+  },
+  {
+   "q": "An HTTP status code 404 means:",
+   "options": [
+    "Server error",
+    "Success",
+    "Redirect",
+    "Page not found"
+   ]
+  },
+  {
+   "q": "Which data format is commonly used by REST APIs to exchange data?",
+   "options": [
+    "BMP",
+    "MP3",
+    "JSON",
+    "EXE"
+   ]
+  },
+  {
+   "q": "Which file system is commonly used by Windows?",
+   "options": [
+    "APFS",
+    "NTFS",
+    "ext4",
+    "XFS"
+   ]
+  },
+  {
+   "q": "An HTTP response code 301 indicates:",
+   "options": [
+    "Permanent redirect",
+    "Created",
+    "Forbidden",
+    "Not found"
+   ]
+  },
+  {
+   "q": "Every correct recursive function must have a:",
+   "options": [
+    "Global variable",
+    "Loop",
+    "Base case",
+    "Pointer"
+   ]
+  },
+  {
+   "q": "In the CIA triad of information security, \"C\" stands for:",
+   "options": [
+    "Control",
+    "Cache",
+    "Confidentiality",
+    "Compression"
+   ]
+  },
+  {
+   "q": "Which protocol is used to transfer files between computers?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "ARP",
+    "DNS"
+   ]
+  },
+  {
+   "q": "An attack that injects malicious scripts into web pages viewed by other users is:",
+   "options": [
+    "XSS",
+    "DDoS",
+    "Ping flood",
+    "Sniffing"
+   ]
+  },
+  {
+   "q": "With the FIFO page replacement algorithm, increasing the number of frames can sometimes increase page faults. This is called:",
+   "options": [
+    "Deadlock",
+    "Thrashing",
+    "Aging",
+    "Belady's anomaly"
+   ]
+  },
+  {
+   "q": "How many usable host addresses does a /26 network have?",
+   "options": [
+    "30",
+    "254",
+    "126",
+    "62"
+   ]
+  },
+  {
+   "q": "A malicious program that disguises itself as useful software is a:",
+   "options": [
+    "Firewall",
+    "Router",
+    "Trojan horse",
+    "Compiler"
+   ]
+  },
+  {
+   "q": "Which tool is widely used for version control of source code?",
+   "options": [
+    "Git",
+    "Paint",
+    "Notepad",
+    "Excel"
+   ]
+  },
+  {
+   "q": "Which device connects multiple computers in a LAN and sends data to the intended computer?",
+   "options": [
+    "Switch",
+    "Antenna",
+    "Scanner",
+    "Repeater"
+   ]
+  },
+  {
+   "q": "A system that watches for suspicious activity in a network is an:",
+   "options": [
+    "ALU",
+    "CPU",
+    "IDS",
+    "DBMS"
+   ]
+  },
+  {
+   "q": "Which SQL join returns all rows from the left table and matching rows from the right table?",
+   "options": [
+    "RIGHT JOIN",
+    "LEFT JOIN",
+    "CROSS JOIN",
+    "INNER JOIN"
+   ]
+  },
+  {
+   "q": "What is the worst-case time complexity of quick sort?",
+   "options": [
+    "O(log n)",
+    "O(n log n)",
+    "O(n^2)",
+    "O(n)"
+   ]
+  },
+  {
+   "q": "A queue in which the last position connects back to the first is a:",
+   "options": [
+    "Circular queue",
+    "Deque",
+    "Priority queue",
+    "Stack"
+   ]
+  },
+  {
+   "q": "In public-key cryptography, a message meant for Ravi is encrypted with:",
+   "options": [
+    "Sender's public key",
+    "Ravi's public key",
+    "A shared password",
+    "Ravi's private key"
+   ]
+  },
+  {
+   "q": "NAT (Network Address Translation) is mainly used to:",
+   "options": [
+    "Encrypt emails",
+    "Block viruses",
+    "Map private IP addresses to a public IP address",
+    "Store web pages"
+   ]
+  },
+  {
+   "q": "Which constraint ensures that a column cannot have NULL values?",
+   "options": [
+    "NOT NULL",
+    "UNIQUE",
+    "DEFAULT",
+    "CHECK"
+   ]
+  },
+  {
+   "q": "How many layers does the OSI model have?",
+   "options": [
+    "7",
+    "4",
+    "9",
+    "5"
+   ]
+  },
+  {
+   "q": "In which phase of a computer's start-up do hardware checks happen before the OS loads?",
+   "options": [
+    "Compilation",
+    "Shutdown",
+    "POST",
+    "Defragmentation"
+   ]
+  },
+  {
+   "q": "An abstract class in Java:",
+   "options": [
+    "Is always final",
+    "Has no subclasses",
+    "Cannot have methods",
+    "Cannot be instantiated directly"
+   ]
+  },
+  {
+   "q": "Which data structure is used to check whether brackets in an expression are balanced?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Tree",
+    "Graph"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "ca-1",
+ "title": "Computer Awareness - Test 1",
+ "minutes": 35,
+ "questions": [
+  {
+   "q": "In Excel, a named range is useful because it:",
+   "options": [
+    "Lets formulas refer to a range by a meaningful name",
+    "Deletes duplicates",
+    "Encrypts the file",
+    "Locks the sheet"
+   ]
+  },
+  {
+   "q": "In core banking, OLTP systems are used for:",
+   "options": [
+    "Real-time processing of day-to-day transactions",
+    "Long-term data analysis only",
+    "Printing statements only",
+    "Image editing"
+   ]
+  },
+  {
+   "q": "Which Windows command traces the route packets take to a host?",
+   "options": [
+    "tracert",
+    "nslookup",
+    "ping",
+    "netsh"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "RBOFFIC",
+    "OFFICER",
+    "ROFFICE",
+    "FFICER2"
+   ],
+   "code": "=MID(\"RRBOFFICER2026\",4,7)"
+  },
+  {
+   "q": "Which Excel shortcut turns a filter on or off for the selected range?",
+   "options": [
+    "Alt+F",
+    "Ctrl+F3",
+    "Ctrl+Shift+L",
+    "Ctrl+L"
+   ]
+  },
+  {
+   "q": "RAID 5 needs at least how many disks?",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "q": "In MS Word, a \"Next Page\" section break is used to:",
+   "options": [
+    "Save the document",
+    "Add a table",
+    "Insert a page number",
+    "Start a new section on the next page, allowing different page setup"
+   ]
+  },
+  {
+   "q": "Compared with POP3, IMAP:",
+   "options": [
+    "Downloads and deletes mail always",
+    "Keeps mail on the server and synchronises across devices",
+    "Encrypts mail by default",
+    "Sends mail"
+   ]
+  },
+  {
+   "q": "The 8-bit two's complement representation of -5 is:",
+   "options": [
+    "11111011",
+    "11111010",
+    "00000101",
+    "10000101"
+   ]
+  },
+  {
+   "q": "A1:A4 contain 2, 4, 6, 8. What does this formula return?",
+   "options": [
+    "20",
+    "8",
+    "12",
+    "18"
+   ],
+   "code": "=SUMPRODUCT((A1:A4>3)*A1:A4)"
+  },
+  {
+   "q": "In Excel, Ctrl+1 opens:",
+   "options": [
+    "Name Manager",
+    "Format Cells",
+    "Paste Special",
+    "Find"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "CD",
+    "FG",
+    "DE",
+    "EF"
+   ],
+   "code": "=RIGHT(LEFT(\"ABCDEFG\",5),2)"
+  },
+  {
+   "q": "A1:A5 contain 5, 15, 25, 35, 45 and B1:B5 contain 10, 20, 30, 40, 50. What does this formula return?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "code": "=COUNTIFS(A1:A5,\">10\",B1:B5,\"<50\")"
+  },
+  {
+   "q": "Which of these is a Class B IPv4 address?",
+   "options": [
+    "224.0.0.1",
+    "172.16.5.4",
+    "192.168.1.1",
+    "10.1.1.1"
+   ]
+  },
+  {
+   "q": "Which Linux command lists running processes?",
+   "options": [
+    "mv",
+    "ps",
+    "ls",
+    "cd"
+   ]
+  },
+  {
+   "q": "In Excel, a PivotTable field placed in the Values area is normally:",
+   "options": [
+    "Used as a filter",
+    "Shown as a column header",
+    "Hidden",
+    "Summarised using functions such as SUM or COUNT"
+   ]
+  },
+  {
+   "q": "A1 = 60 and B1 = 25. What does this formula return?",
+   "options": [
+    "Y",
+    "TRUE",
+    "N",
+    "Error"
+   ],
+   "code": "=IF(AND(A1>50,B1<30),\"Y\",\"N\")"
+  },
+  {
+   "q": "A1:A5 contain p, q, r, s, t and B1:B5 contain 10, 20, 30, 40, 50. What does this formula return?",
+   "options": [
+    "s",
+    "t",
+    "r",
+    "40"
+   ],
+   "code": "=INDEX(A1:A5,MATCH(40,B1:B5,0))"
+  },
+  {
+   "q": "Which Excel shortcut inserts the SUM function for the selected cells?",
+   "options": [
+    "Alt+=",
+    "F9",
+    "Shift+=",
+    "Ctrl+="
+   ]
+  },
+  {
+   "q": "Card tokenisation, introduced by the RBI for online payments, means:",
+   "options": [
+    "Blocking all online use",
+    "Adding a second PIN",
+    "Replacing the actual card number with a unique token",
+    "Printing the card number bigger"
+   ]
+  },
+  {
+   "q": "Which feature of Core Banking Solution (CBS) lets a customer use any branch of the bank for transactions?",
+   "options": [
+    "Offline processing",
+    "Centralised database",
+    "Manual ledgers",
+    "Local database at each branch"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "-1",
+    "-2",
+    "1",
+    "2"
+   ],
+   "code": "=MOD(-7,3)"
+  },
+  {
+   "q": "A Type 1 hypervisor:",
+   "options": [
+    "Runs inside a web browser",
+    "Runs directly on the hardware",
+    "Runs on top of another operating system",
+    "Cannot host virtual machines"
+   ]
+  },
+  {
+   "q": "LLM in the context of AI stands for:",
+   "options": [
+    "Large Language Model",
+    "Low Level Machine",
+    "Local Link Module",
+    "Linear Logic Method"
+   ]
+  },
+  {
+   "q": "During a PowerPoint slide show, pressing the key B will:",
+   "options": [
+    "Start the slide show",
+    "Go back one slide",
+    "Blacken the screen",
+    "Save the file"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "1,234.50",
+    "1,234.5",
+    "1234.50",
+    "1.234,50"
+   ],
+   "code": "=TEXT(1234.5,\"#,##0.00\")"
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "10",
+    "0",
+    "Err",
+    "#DIV/0!"
+   ],
+   "code": "=IFERROR(10/0,\"Err\")"
+  },
+  {
+   "q": "A Hardware Security Module (HSM) in banks is used to:",
+   "options": [
+    "Print passbooks",
+    "Protect and manage cryptographic keys, such as PIN keys",
+    "Cool servers",
+    "Scan cheques"
+   ]
+  },
+  {
+   "q": "A1:A5 contain 12, 45, 7, 30, 22. What does this formula return?",
+   "options": [
+    "12",
+    "45",
+    "30",
+    "22"
+   ],
+   "code": "=LARGE(A1:A5,2)"
+  },
+  {
+   "q": "Hexadecimal addition: 2F + 1B equals:",
+   "options": [
+    "4B",
+    "5A",
+    "3A",
+    "4A"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "12.35",
+    "12.3",
+    "12.34",
+    "13"
+   ],
+   "code": "=ROUNDUP(12.341,2)"
+  },
+  {
+   "q": "The octal number 157 equals which decimal number?",
+   "options": [
+    "127",
+    "103",
+    "111",
+    "117"
+   ]
+  },
+  {
+   "q": "What does this formula return?",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "3"
+   ],
+   "code": "=LEN(TRIM(\"  a  b  \"))"
+  },
+  {
+   "q": "In Excel, which feature removes repeated rows from a list?",
+   "options": [
+    "Data Validation",
+    "Text to Columns",
+    "Goal Seek",
+    "Remove Duplicates"
+   ]
+  },
+  {
+   "q": "Which Windows command shows the IP configuration of a computer?",
+   "options": [
+    "ping",
+    "ifconfig",
+    "netstat only",
+    "ipconfig"
+   ]
+  },
+  {
+   "q": "Compared with BIOS, UEFI can boot from disks larger than 2 TB because it supports:",
+   "options": [
+    "Floppy drives",
+    "GPT partitioning",
+    "FAT only",
+    "Serial ports only"
+   ]
+  },
+  {
+   "q": "In MS Word, which feature highlights every edit made by reviewers so it can be accepted or rejected?",
+   "options": [
+    "Track Changes",
+    "Mail Merge",
+    "Spell Check",
+    "Format Painter"
+   ]
+  },
+  {
+   "q": "A1:A3 contain a, b, c and B1:B3 contain 10, 20, 30. What does this formula return?",
+   "options": [
+    "10",
+    "20",
+    "#N/A",
+    "30"
+   ],
+   "code": "=VLOOKUP(\"B\",A1:B3,2,0)"
+  },
+  {
+   "q": "In Word, which shortcut copies only the formatting of the selected text?",
+   "options": [
+    "Ctrl+C",
+    "Ctrl+F",
+    "Ctrl+Alt+C",
+    "Ctrl+Shift+C"
+   ]
+  },
+  {
+   "q": "Binary multiplication: 1101 × 11 equals:",
+   "options": [
+    "100011",
+    "101101",
+    "110011",
+    "100111"
+   ]
+  }
+ ]
+}

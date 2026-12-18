@@ -1,0 +1,367 @@
+{
+ "id": "fa-1",
+ "title": "Financial Awareness - Test 1",
+ "minutes": 35,
+ "questions": [
+  {
+   "q": "An individual investor can use UPI to apply for an IPO up to a value of:",
+   "options": [
+    "₹10 lakh",
+    "₹5 lakh",
+    "₹2 lakh",
+    "₹1 lakh"
+   ]
+  },
+  {
+   "q": "Which institution was named by the RBI as the developer of MuleHunter.AI?",
+   "options": [
+    "NABARD",
+    "SIDBI",
+    "NPCI",
+    "RBI Innovation Hub"
+   ]
+  },
+  {
+   "q": "The gross market borrowing planned in Budget 2026-27 is about:",
+   "options": [
+    "₹17.2 lakh crore",
+    "₹20.0 lakh crore",
+    "₹11.5 lakh crore",
+    "₹14.0 lakh crore"
+   ]
+  },
+  {
+   "q": "Under the DMT Directions 2026, a walk-in customer can remit up to how much in cash through NEFT at a bank branch?",
+   "options": [
+    "₹25,000",
+    "₹10,000",
+    "₹50,000",
+    "₹1 lakh"
+   ]
+  },
+  {
+   "q": "Under PMJJBY, the life insurance cover and annual premium are:",
+   "options": [
+    "₹2 lakh and ₹20",
+    "₹2 lakh and ₹436",
+    "₹5 lakh and ₹1,000",
+    "₹1 lakh and ₹330"
+   ]
+  },
+  {
+   "q": "Under RBI's scale-based regulation, NBFCs are placed in how many layers?",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "q": "India's real GDP growth in Q2 FY27 on the new base year 2022-23 was 7.9%. Nominal GDP growth was about:",
+   "options": [
+    "12.5%",
+    "7.9%",
+    "9.5%",
+    "15.0%"
+   ]
+  },
+  {
+   "q": "The RBI's December 2026 projection for CPI inflation in FY2026-27 is:",
+   "options": [
+    "4.5%",
+    "3.8%",
+    "6.4%",
+    "5.3%"
+   ]
+  },
+  {
+   "q": "By how many basis points in total was the repo rate raised between the August 2026 hold and the December 2026 policy?",
+   "options": [
+    "100",
+    "50",
+    "25",
+    "75"
+   ]
+  },
+  {
+   "q": "SEBI's T+1 settlement cycle for equities means that trades are settled:",
+   "options": [
+    "On the same day",
+    "One week after the trade",
+    "One hour after the trade",
+    "One working day after the trade"
+   ]
+  },
+  {
+   "q": "Under the Kisan Credit Card scheme, the interest subvention and prompt repayment incentive together make the effective rate on loans up to ₹3 lakh:",
+   "options": [
+    "7% per annum",
+    "12% per annum",
+    "9% per annum",
+    "4% per annum"
+   ]
+  },
+  {
+   "q": "The Income-tax Act, 2025 came into force on:",
+   "options": [
+    "1 April 2027",
+    "1 January 2026",
+    "1 April 2025",
+    "1 April 2026"
+   ]
+  },
+  {
+   "q": "Net FDI in H1 of FY27 was about USD 9.5 bn against USD 8.1 bn a year earlier. The increase is approximately:",
+   "options": [
+    "7%",
+    "37%",
+    "17%",
+    "27%"
+   ]
+  },
+  {
+   "q": "Retail e-rupee circulation fell from ₹1,016.46 crore to ₹771.66 crore in FY26. The percentage fall is about:",
+   "options": [
+    "24%",
+    "14%",
+    "34%",
+    "44%"
+   ]
+  },
+  {
+   "q": "A sub-standard asset is one that has remained an NPA for a period of:",
+   "options": [
+    "More than 36 months",
+    "Up to 12 months",
+    "More than 12 months",
+    "More than 5 years"
+   ]
+  },
+  {
+   "q": "Under the RBI E-mandate Framework 2026, recurring payments need no fresh authentication up to ₹15,000, and the higher limit for insurance premiums, mutual fund subscriptions and credit card bills is:",
+   "options": [
+    "₹25,000",
+    "₹5 lakh",
+    "₹1 lakh",
+    "₹50,000"
+   ]
+  },
+  {
+   "q": "Under the DMT Directions 2026, cash pay-out is limited per transaction and per month per beneficiary to:",
+   "options": [
+    "₹10,000 and ₹25,000",
+    "₹50,000 and ₹1 lakh",
+    "₹25,000 and ₹50,000",
+    "₹5,000 and ₹10,000"
+   ]
+  },
+  {
+   "q": "Under Basel III as applied in India, the minimum total capital ratio including the capital conservation buffer is:",
+   "options": [
+    "9%",
+    "10.5%",
+    "11.5%",
+    "8%"
+   ]
+  },
+  {
+   "q": "CPI inflation for October 2026 under the new series (base 2024) was:",
+   "options": [
+    "6.09%",
+    "7.4%",
+    "5.0%",
+    "4.1%"
+   ]
+  },
+  {
+   "q": "Under PMJDY, the overdraft facility available on eligible accounts is up to:",
+   "options": [
+    "₹2,000",
+    "₹10,000",
+    "₹50,000",
+    "₹5,000"
+   ]
+  },
+  {
+   "q": "An NBFC is treated as systemically important (NBFC-ND-SI) if its asset size is at least:",
+   "options": [
+    "₹1,000 crore",
+    "₹100 crore",
+    "₹500 crore",
+    "₹5,000 crore"
+   ]
+  },
+  {
+   "q": "NPCI's proposed MDR on certain UPI merchant payments was 0.4% above a threshold and subject to a cap per transaction of:",
+   "options": [
+    "₹300",
+    "₹3,000",
+    "₹1,000",
+    "₹30"
+   ]
+  },
+  {
+   "q": "The 16th Finance Commission, which covers the period 2026-31, is chaired by:",
+   "options": [
+    "Y.V. Reddy",
+    "Vijay Kelkar",
+    "Arvind Panagariya",
+    "N.K. Singh"
+   ]
+  },
+  {
+   "q": "The RBI's December 2026 policy projects India's real GDP growth for FY2026-27 at:",
+   "options": [
+    "7.1%",
+    "8.0%",
+    "7.5%",
+    "6.8%"
+   ]
+  },
+  {
+   "q": "Under the IBC, 2016, the corporate insolvency resolution process must be completed within a maximum of (including extension and litigation time):",
+   "options": [
+    "330 days",
+    "180 days",
+    "270 days",
+    "90 days"
+   ]
+  },
+  {
+   "q": "Under the Prevention of Money Laundering Act, 2002, suspicious transaction reports from banks are filed with:",
+   "options": [
+    "FIU-IND",
+    "SEBI",
+    "CBI",
+    "NPCI"
+   ]
+  },
+  {
+   "q": "Budget 2026-27 pegs capital expenditure at:",
+   "options": [
+    "₹10.0 lakh crore",
+    "₹15.0 lakh crore",
+    "₹12.2 lakh crore",
+    "₹11.1 lakh crore"
+   ]
+  },
+  {
+   "q": "The age group eligible to join the Atal Pension Yojana is:",
+   "options": [
+    "21 to 60 years",
+    "25 to 45 years",
+    "18 to 40 years",
+    "18 to 50 years"
+   ]
+  },
+  {
+   "q": "Which two features were announced for UPI at Global Fintech Fest 2026 in Mumbai?",
+   "options": [
+    "Tap & Pay and MyUPI",
+    "UPI Lite X and UPI Circle",
+    "UPI 123PAY and AutoPay",
+    "BHIM Pay and e-RUPI"
+   ]
+  },
+  {
+   "q": "The India Digital Payment Intelligence pilot was reported to be running with how many banks in September 2026?",
+   "options": [
+    "Eight",
+    "Three",
+    "Fifteen",
+    "Forty"
+   ]
+  },
+  {
+   "q": "In RBI's asset classification, a loan whose interest or principal is overdue for more than 90 days is a:",
+   "options": [
+    "Non-performing asset",
+    "Special mention account",
+    "Standard asset",
+    "Written-off asset"
+   ]
+  },
+  {
+   "q": "Under RBI's digital lending guidelines on Default Loss Guarantee (DLG), the cover can be up to what share of the loan portfolio?",
+   "options": [
+    "10%",
+    "20%",
+    "2%",
+    "5%"
+   ]
+  },
+  {
+   "q": "The Banking Laws (Amendment) Act 2025 allows a depositor to nominate up to:",
+   "options": [
+    "2 persons",
+    "4 persons",
+    "3 persons",
+    "5 persons"
+   ]
+  },
+  {
+   "q": "Small Finance Banks must give what share of their Adjusted Net Bank Credit to the priority sector?",
+   "options": [
+    "40%",
+    "75%",
+    "50%",
+    "90%"
+   ]
+  },
+  {
+   "q": "Fairfax's acquisition of IDBI Bank involves a stake of about 60.72% for:",
+   "options": [
+    "₹72,878 crore",
+    "₹52,878 crore",
+    "₹32,878 crore",
+    "₹12,878 crore"
+   ]
+  },
+  {
+   "q": "The Prompt Corrective Action (PCA) framework of the RBI uses which parameters as triggers?",
+   "options": [
+    "Inflation and growth",
+    "Capital, asset quality and profitability",
+    "Deposits and branches",
+    "Exports and imports"
+   ]
+  },
+  {
+   "q": "Who took over as MD and CEO of HDFC Bank on 27 October 2026?",
+   "options": [
+    "Sashidhar Jagdishan",
+    "Srinivasan Vaidyanathan",
+    "Anup Bagchi",
+    "Kaizad Bharucha"
+   ]
+  },
+  {
+   "q": "The on-device biometric limit for UPI payments rose from ₹5,000 to ₹10,000 on:",
+   "options": [
+    "15 September 2026",
+    "1 April 2026",
+    "3 July 2026",
+    "7 August 2026"
+   ]
+  },
+  {
+   "q": "Floating rate retail loans (home, auto, MSE) are linked to an external benchmark under:",
+   "options": [
+    "EBLR",
+    "MCLR",
+    "BPLR",
+    "Base rate"
+   ]
+  },
+  {
+   "q": "Budget 2026-27 targets a fiscal deficit of what percentage of GDP?",
+   "options": [
+    "3.5%",
+    "4.8%",
+    "4.3%",
+    "5.1%"
+   ]
+  }
+ ]
+}

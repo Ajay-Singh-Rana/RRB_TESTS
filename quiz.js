@@ -26,6 +26,17 @@
     api({ action: 'info', code: code }).then(function (r) {
       if (!r.ok) { $('btn-start').disabled = false; msg.textContent = r.error || 'Something went wrong.'; return; }
       if (r.status !== 'new') { startWith(code, name, false); return; }   // already started: resume, no notes
+      // Make sure the test file is actually published BEFORE anything is started on the server.
+      fetch('tests/' + encodeURIComponent(r.testId) + '.json', { cache: 'no-store' }).then(function (t) {
+        if (!t.ok) throw 0;
+      }).then(function () { return loadNotes(code, name, r); }).catch(function () {
+        $('btn-start').disabled = false;
+        msg.textContent = 'The test file "' + r.testId + '" is not available on the site yet (nothing was started and your code is unchanged). Ask the organiser to publish it, then try again.';
+      });
+    });
+  }
+  function loadNotes(code, name, r) {
+    return Promise.resolve().then(function () {
       fetch('notes/' + encodeURIComponent(r.testId) + '.json').then(function (x) { if (!x.ok) throw 0; return x.json(); })
         .then(function (n) {
           if (!n || !n.cards || !n.cards.length) throw 0;
@@ -111,7 +122,7 @@
         saveSession(); $('qtitle').textContent = t.title;
         show('screen-quiz'); renderQ(); renderPalette(); startTimer();
       });
-    }).catch(function () { $('btn-start').disabled = false; $('start-msg').textContent = 'Could not load the test.'; });
+    }).catch(function () { $('btn-start').disabled = false; $('start-msg').textContent = 'Could not load the test file. Refresh the page and try again; your code and timer are unchanged on the server, so you can resume.'; });
   }
 
   function renderQ() {

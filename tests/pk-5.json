@@ -1,0 +1,380 @@
+{
+ "id": "pk-5",
+ "title": "Professional Knowledge: Programming Methodologies",
+ "minutes": 45,
+ "questions": [
+  {
+   "q": "The \"fragile base class\" problem in inheritance means that:",
+   "options": [
+    "Subclasses cannot override methods",
+    "A change in a base class can unexpectedly break its subclasses",
+    "Objects cannot be created from base classes",
+    "Base classes cannot have methods"
+   ]
+  },
+  {
+   "q": "Which design pattern changes an object's behaviour by holding and swapping a family of interchangeable algorithms?",
+   "options": [
+    "Prototype",
+    "Singleton",
+    "Adapter",
+    "Strategy"
+   ]
+  },
+  {
+   "q": "In Python, mixin classes are normally implemented using:",
+   "options": [
+    "Multiple inheritance",
+    "Method chaining",
+    "Pipes",
+    "Static typing"
+   ]
+  },
+  {
+   "q": "A Square class extends Rectangle, but setting the width of a Square also changes its height, which breaks code written for Rectangle. Which principle is violated?",
+   "options": [
+    "Open/Closed",
+    "Single Responsibility",
+    "Interface Segregation",
+    "Liskov Substitution"
+   ]
+  },
+  {
+   "q": "Method chaining (a fluent interface) works because each method:",
+   "options": [
+    "Returns void",
+    "Is static",
+    "Is private",
+    "Returns the current object"
+   ]
+  },
+  {
+   "q": "A common drawback of long method chains is that:",
+   "options": [
+    "Debugging is harder because one line contains many calls",
+    "They disable inheritance",
+    "They use a different language",
+    "They cannot be compiled"
+   ]
+  },
+  {
+   "q": "Java: What is the output of the code?",
+   "options": [
+    "55",
+    "9",
+    "35",
+    "15"
+   ],
+   "code": "System.out.println(java.util.Arrays.asList(1, 2, 3, 4, 5).stream().filter(x -> x % 2 == 1).map(x -> x * x).reduce(0, Integer::sum));"
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "['bank', ' exam']",
+    "['bank', 'exam']",
+    "['Bank', 'Exam']",
+    "[' bank', ' exam ']"
+   ],
+   "code": "print(\"  Bank, Exam \".strip().lower().split(\",\"))"
+  },
+  {
+   "q": "Which is an advantage of delegation over inheritance?",
+   "options": [
+    "It removes the need for objects",
+    "It needs less code in every case",
+    "The helper can be replaced at run time",
+    "It always runs faster"
+   ]
+  },
+  {
+   "q": "Which pair is the best example of aggregation?",
+   "options": [
+    "House and its Rooms",
+    "Team and its Players",
+    "Car and its Engine",
+    "Person and their Heart"
+   ]
+  },
+  {
+   "q": "Which of the following is a pipes-and-filters style of processing?",
+   "options": [
+    "Output of one stage is passed as input to the next stage",
+    "Stages never share data",
+    "All stages work on one shared global variable",
+    "Each stage calls the previous stage back"
+   ]
+  },
+  {
+   "q": "Java: What is the output of the code?",
+   "options": [
+    "L-",
+    "L-circle",
+    "Error",
+    "circle"
+   ],
+   "code": "interface Shape { String name(); }\nstatic class Circle implements Shape { public String name() { return \"circle\"; } }\nstatic class Labeled implements Shape {\n    Shape s;\n    Labeled(Shape s) { this.s = s; }\n    public String name() { return \"L-\" + s.name(); }\n}\nSystem.out.println(new Labeled(new Circle()).name());"
+  },
+  {
+   "q": "In composition (as defined in UML), if the whole object is destroyed then:",
+   "options": [
+    "Its parts become static",
+    "Nothing is deleted",
+    "Its parts live on independently",
+    "Its parts are destroyed with it"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "[1, 2, 3]",
+    "None",
+    "Error",
+    "[3, 1, 2]"
+   ],
+   "code": "class Wrapper:\n    def __init__(self, o): self.o = o\n    def __getattr__(self, n): return getattr(self.o, n)\nw = Wrapper([3, 1, 2])\nw.sort()\nprint(w.o)"
+  },
+  {
+   "q": "A multiplicity of \"1..*\" on an association end means:",
+   "options": [
+    "Zero or one",
+    "Zero or more",
+    "Exactly one",
+    "One or more"
+   ]
+  },
+  {
+   "q": "Delegation in object-oriented programming means that:",
+   "options": [
+    "A class has no methods",
+    "An object hands over part of its work to another helper object",
+    "Objects are copied",
+    "A subclass overrides all methods"
+   ]
+  },
+  {
+   "q": "A class that receives another object only as a method parameter, and does not store it, has which relationship with that class?",
+   "options": [
+    "Composition",
+    "Dependency",
+    "Inheritance",
+    "Aggregation"
+   ]
+  },
+  {
+   "q": "Java: What is the output of the code?",
+   "options": [
+    "cba",
+    "ab",
+    "bca",
+    "abc"
+   ],
+   "code": "System.out.println(new StringBuilder(\"ab\").append(\"c\").reverse().toString());"
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "flap",
+    "Error",
+    "none",
+    "flapnone"
+   ],
+   "code": "class Fly:\n    def go(self): return \"flap\"\nclass NoFly:\n    def go(self): return \"none\"\nclass Duck:\n    def __init__(self, b): self.b = b\n    def move(self): return self.b.go()\nd = Duck(Fly())\nd.b = NoFly()\nprint(d.move())"
+  },
+  {
+   "q": "What is the main risk of a bidirectional association between two objects in a reference-counted language?",
+   "options": [
+    "Compilation always fails",
+    "Circular references that may prevent memory from being released",
+    "Faster execution",
+    "Loss of inheritance"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "NameError",
+    "Gita",
+    "AttributeError",
+    "None"
+   ],
+   "code": "class Teacher:\n    def __init__(self, name): self.name = name\nclass Dept:\n    def __init__(self, t): self.t = t\nt = Teacher(\"Gita\")\nd = Dept(t)\ndel d\nprint(t.name)"
+  },
+  {
+   "q": "In Kotlin, class delegation is declared using the keyword:",
+   "options": [
+    "from",
+    "with",
+    "extends",
+    "by"
+   ]
+  },
+  {
+   "q": "Which relationship is the weakest \"whole-part\" relationship, where the part can exist without the whole?",
+   "options": [
+    "Realisation",
+    "Composition",
+    "Aggregation",
+    "Inheritance"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "print",
+    "None",
+    "Office",
+    "Error"
+   ],
+   "code": "class Printer:\n    def p(self): return \"print\"\nclass Office:\n    def __init__(self): self.pr = Printer()\n    def p(self): return self.pr.p()\nprint(Office().p())"
+  },
+  {
+   "q": "In UML, aggregation is drawn with:",
+   "options": [
+    "A hollow diamond at the whole",
+    "A hollow triangle",
+    "A filled diamond at the whole",
+    "A dashed arrow"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "Error",
+    "LOG:",
+    "run",
+    "LOG:run"
+   ],
+   "code": "class Logger:\n    def log(self, m):\n        return \"LOG:\" + m\nclass Service:\n    def __init__(self):\n        self.l = Logger()\n    def run(self):\n        return self.l.log(\"run\")\nprint(Service().run())"
+  },
+  {
+   "q": "What is the key difference between delegation and simple forwarding?",
+   "options": [
+    "Forwarding needs inheritance",
+    "There is no difference",
+    "Delegation works only in Java",
+    "In delegation the delegate acts on behalf of the original object (the original self is passed), while in forwarding the delegate uses its own self"
+   ]
+  },
+  {
+   "q": "In UML, a dashed arrow between two classes represents:",
+   "options": [
+    "Dependency",
+    "Aggregation",
+    "Inheritance",
+    "Composition"
+   ]
+  },
+  {
+   "q": "In the pipeline \"sort file | uniq -c\", why is sort used first?",
+   "options": [
+    "sort adds line numbers",
+    "uniq cannot read files",
+    "sort deletes duplicates",
+    "uniq counts only adjacent duplicate lines"
+   ]
+  },
+  {
+   "q": "Which statement is correct?",
+   "options": [
+    "Inheritance should be used only when the subclass is truly a specialised kind of the parent",
+    "Composition requires multiple inheritance",
+    "Inheritance should always be preferred",
+    "Composition cannot hold more than one object"
+   ]
+  },
+  {
+   "q": "Which is a key benefit of composition over inheritance?",
+   "options": [
+    "It always uses less memory",
+    "Behaviour can be changed at run time by replacing a component",
+    "It makes all fields public",
+    "It removes the need for interfaces"
+   ]
+  },
+  {
+   "q": "The design guideline \"favour composition over inheritance\" mainly encourages building classes using:",
+   "options": [
+    "\"is-a\" relationships",
+    "Global variables",
+    "\"has-a\" relationships",
+    "Static methods only"
+   ]
+  },
+  {
+   "q": "Java: What is the output of the code?",
+   "options": [
+    "Compilation error",
+    "NullPointerException",
+    "null",
+    "Ravi"
+   ],
+   "code": "static class Teacher { String n; Teacher(String n) { this.n = n; } }\nstatic class Dept { Teacher t; void add(Teacher t) { this.t = t; } }\nTeacher t = new Teacher(\"Ravi\");\nDept d = new Dept();\nd.add(t);\nd = null;\nSystem.out.println(t.n);"
+  },
+  {
+   "q": "The Decorator pattern adds responsibilities to an object by:",
+   "options": [
+    "Wrapping it and delegating calls to it",
+    "Making it final",
+    "Copying all of its fields",
+    "Using global variables"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "[0, 2, 4, 6, 8]",
+    "[0, 4]",
+    "[0, 4, 8]",
+    "[4, 8]"
+   ],
+   "code": "nums = (x * 2 for x in range(5))\nevens = (x for x in nums if x % 4 == 0)\nprint(list(evens))"
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "[9, 10, 100]",
+    "['10', '100', '9']",
+    "['9', '10', '100']",
+    "['100', '10', '9']"
+   ],
+   "code": "print(sorted(map(str, [10, 9, 100])))"
+  },
+  {
+   "q": "In C++, the expression cout << 1 << 2 works because operator<< returns:",
+   "options": [
+    "void",
+    "An int",
+    "A reference to the stream",
+    "A string"
+   ]
+  },
+  {
+   "q": "Python: What is the output of the code?",
+   "options": [
+    "None",
+    "[2]",
+    "Error",
+    "[1, 2]"
+   ],
+   "code": "class Q:\n    def __init__(self): self.v = []\n    def add(self, x):\n        self.v.append(x)\n        return self\nprint(Q().add(1).add(2).v)"
+  },
+  {
+   "q": "Association between two classes means that:",
+   "options": [
+    "One class is a private copy of the other",
+    "One class extends the other",
+    "Both classes must share a database",
+    "One object uses or knows about another object, and both can exist independently"
+   ]
+  },
+  {
+   "q": "In a Unix pipeline such as ls | wc -l, the pipe symbol:",
+   "options": [
+    "Copies the first command",
+    "Sends the output of the first command as the input of the second",
+    "Saves output to a file",
+    "Runs both commands on separate computers"
+   ]
+  }
+ ]
+}
